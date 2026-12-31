@@ -6,6 +6,7 @@ I'm a master's student at UNC Chapel Hill, finishing an M.S. in Management in Ma
 |---|---|---|
 | [Customer value forecast](customer-ltv-forecast) | How much profit will a subscription business's current customers bring in next year? | Python, pandas, SciPy |
 | [Studio North replay dashboard](studio-north-replay) | What could a company have known about its customers each month? | JavaScript, Python, DuckDB |
+| [FOX Sports World Cup survey](fox-sports-survey) | What would get students to watch the World Cup? | Qualtrics, R, ggplot2 |
 | [Tar Heels scoring analysis](unc-basketball) | Who carried UNC men's basketball in 2025-26? | R, dplyr, ggplot2, hoopR, Flourish |
 
 ## Customer value forecast
@@ -19,6 +20,12 @@ A class assignment where I built our team's entry with Claude. It predicts 2026 
 An interactive dashboard for the same subscription business. Pick any month from January 2024 to December 2025 to see only what the company could have known then: who was staying, whether new customers were paying back their cost and where to spend next.
 
 [![Screenshot of the replay dashboard set to December 2025](studio-north-replay/charts/dashboard.png)](studio-north-replay)
+
+## FOX Sports World Cup survey
+
+Survey research behind my team's first-place campaign for FOX Sports. Almost no one knew about the network's community work, but fixing that wouldn't have brought in many viewers. The national team would.
+
+![Bar chart of what would make people more likely to watch the World Cup. National team leads at 76% and nonprofit engagement is last at 10%.](fox-sports-survey/charts/01_world_cup_drivers.png)
 
 ## Tar Heels scoring analysis
 
