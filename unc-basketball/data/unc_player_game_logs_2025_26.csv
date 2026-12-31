@@ -1,0 +1,529 @@
+game_date,matchup,result,team_score,opponent_team_score,player,position,starter,min,pts,reb,oreb,dreb,ast,stl,blk,tov,pf,fgm,fga,fg3m,fg3a,ftm,fta
+2025-11-03,vs Central Arkansas,W,94,54,Caleb Wilson,F,TRUE,25,22,4,2,2,3,1,1,2,2,8,10,1,1,5,6
+2025-11-03,vs Central Arkansas,W,94,54,Henri Veesaar,C,TRUE,25,14,10,4,6,1,1,1,2,1,6,9,0,1,2,2
+2025-11-03,vs Central Arkansas,W,94,54,Kyan Evans,G,TRUE,25,15,6,0,6,5,4,0,2,2,5,8,4,7,1,2
+2025-11-03,vs Central Arkansas,W,94,54,Seth Trimble,G,TRUE,24,12,2,0,2,4,2,0,2,2,4,8,0,2,4,4
+2025-11-03,vs Central Arkansas,W,94,54,Luka Bogavac,G,FALSE,20,10,3,1,2,5,2,0,1,1,3,9,1,5,3,4
+2025-11-03,vs Central Arkansas,W,94,54,Jarin Stevenson,F,TRUE,19,5,1,1,0,0,0,0,0,0,1,4,0,1,3,4
+2025-11-03,vs Central Arkansas,W,94,54,Jonathan Powell,G,FALSE,15,3,0,0,0,1,1,0,1,0,1,6,1,6,0,0
+2025-11-03,vs Central Arkansas,W,94,54,Derek Dixon,G,FALSE,13,3,6,1,5,0,1,0,0,4,1,2,1,2,0,0
+2025-11-03,vs Central Arkansas,W,94,54,Zayden High,F,FALSE,11,0,4,0,4,2,0,1,1,0,0,3,0,0,0,0
+2025-11-03,vs Central Arkansas,W,94,54,Jaydon Young,G,FALSE,6,5,1,1,0,0,1,0,0,1,2,4,1,3,0,0
+2025-11-03,vs Central Arkansas,W,94,54,James Brown,F,FALSE,5,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+2025-11-03,vs Central Arkansas,W,94,54,Isaiah Denis,G,FALSE,4,5,1,0,1,0,0,0,1,0,2,2,1,1,0,0
+2025-11-03,vs Central Arkansas,W,94,54,John Holbrook,F,FALSE,2,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+2025-11-03,vs Central Arkansas,W,94,54,Ivan Matlekovic,C,FALSE,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-11-03,vs Central Arkansas,W,94,54,Evan Smith,G,FALSE,2,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0
+2025-11-03,vs Central Arkansas,W,94,54,Elijah Davis,G,FALSE,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-11-07,vs Kansas,W,87,74,Henri Veesaar,C,TRUE,38,20,4,2,2,4,0,1,4,3,8,12,2,5,2,2
+2025-11-07,vs Kansas,W,87,74,Seth Trimble,G,TRUE,36,17,8,1,7,3,0,0,1,2,7,17,0,5,3,3
+2025-11-07,vs Kansas,W,87,74,Kyan Evans,G,TRUE,32,12,2,0,2,3,2,0,2,1,5,11,2,7,0,1
+2025-11-07,vs Kansas,W,87,74,Caleb Wilson,F,TRUE,31,24,7,2,5,4,4,0,1,3,9,11,0,1,6,9
+2025-11-07,vs Kansas,W,87,74,Jarin Stevenson,F,TRUE,23,3,6,3,3,1,2,1,1,2,1,3,1,3,0,1
+2025-11-07,vs Kansas,W,87,74,Luka Bogavac,G,FALSE,19,5,3,0,3,1,0,0,0,1,2,6,1,3,0,0
+2025-11-07,vs Kansas,W,87,74,Derek Dixon,G,FALSE,8,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0
+2025-11-07,vs Kansas,W,87,74,Zayden High,F,FALSE,7,3,2,2,0,0,0,0,1,1,1,2,1,1,0,1
+2025-11-07,vs Kansas,W,87,74,Jonathan Powell,G,FALSE,6,3,0,0,0,0,1,0,0,2,1,4,1,2,0,0
+2025-11-07,vs Kansas,W,87,74,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2025-11-07,vs Kansas,W,87,74,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2025-11-07,vs Kansas,W,87,74,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2025-11-07,vs Kansas,W,87,74,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-07,vs Kansas,W,87,74,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-07,vs Kansas,W,87,74,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-07,vs Kansas,W,87,74,Jaydon Young,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-11,vs Radford,W,89,74,Luka Bogavac,G,TRUE,31,19,3,1,2,5,2,0,0,3,7,18,3,11,2,4
+2025-11-11,vs Radford,W,89,74,Henri Veesaar,C,TRUE,28,18,7,1,6,0,0,1,1,2,5,7,1,1,7,11
+2025-11-11,vs Radford,W,89,74,Jarin Stevenson,F,TRUE,25,15,7,3,4,0,1,0,1,1,2,6,1,5,10,12
+2025-11-11,vs Radford,W,89,74,Kyan Evans,G,TRUE,24,3,2,0,2,5,1,0,2,2,1,1,0,0,1,1
+2025-11-11,vs Radford,W,89,74,Caleb Wilson,F,TRUE,22,13,14,5,9,2,1,1,1,3,4,13,0,1,5,9
+2025-11-11,vs Radford,W,89,74,Jonathan Powell,G,FALSE,22,8,1,0,1,1,1,1,0,4,3,6,2,4,0,2
+2025-11-11,vs Radford,W,89,74,Derek Dixon,G,FALSE,18,7,5,0,5,1,0,0,2,0,1,5,1,4,4,6
+2025-11-11,vs Radford,W,89,74,Jaydon Young,G,FALSE,10,2,0,0,0,0,0,1,3,0,1,6,0,3,0,0
+2025-11-11,vs Radford,W,89,74,Zayden High,F,FALSE,9,0,6,2,4,1,1,0,1,1,0,1,0,1,0,0
+2025-11-11,vs Radford,W,89,74,James Brown,F,FALSE,8,4,3,1,2,0,0,0,0,4,1,1,0,0,2,4
+2025-11-11,vs Radford,W,89,74,Isaiah Denis,G,FALSE,3,0,0,0,0,0,0,0,0,2,0,1,0,1,0,0
+2025-11-11,vs Radford,W,89,74,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2025-11-11,vs Radford,W,89,74,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2025-11-11,vs Radford,W,89,74,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-11,vs Radford,W,89,74,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-11,vs Radford,W,89,74,Seth Trimble,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-14,vs North Carolina Central,W,97,53,Caleb Wilson,F,TRUE,29,21,13,2,11,3,0,4,1,2,7,8,1,1,6,8
+2025-11-14,vs North Carolina Central,W,97,53,Kyan Evans,G,TRUE,27,7,3,0,3,7,0,0,1,2,2,5,1,3,2,2
+2025-11-14,vs North Carolina Central,W,97,53,Luka Bogavac,G,TRUE,25,13,2,1,1,2,0,0,2,2,4,7,2,5,3,3
+2025-11-14,vs North Carolina Central,W,97,53,Henri Veesaar,C,TRUE,24,12,11,2,9,2,0,5,2,3,4,5,0,0,4,6
+2025-11-14,vs North Carolina Central,W,97,53,Jarin Stevenson,F,TRUE,21,5,3,3,0,1,1,2,3,0,2,6,1,4,0,0
+2025-11-14,vs North Carolina Central,W,97,53,Jonathan Powell,G,FALSE,19,9,4,1,3,1,0,0,1,0,2,6,2,6,3,4
+2025-11-14,vs North Carolina Central,W,97,53,Derek Dixon,G,FALSE,16,9,3,0,3,3,0,0,0,0,3,5,3,5,0,0
+2025-11-14,vs North Carolina Central,W,97,53,Zayden High,F,FALSE,14,11,2,0,2,1,0,2,0,2,3,7,0,1,5,6
+2025-11-14,vs North Carolina Central,W,97,53,James Brown,F,FALSE,6,1,3,1,2,1,0,1,0,0,0,0,0,0,1,2
+2025-11-14,vs North Carolina Central,W,97,53,Isaiah Denis,G,FALSE,6,5,3,1,2,0,0,0,0,2,2,2,1,1,0,0
+2025-11-14,vs North Carolina Central,W,97,53,Jaydon Young,G,FALSE,6,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0
+2025-11-14,vs North Carolina Central,W,97,53,John Holbrook,F,FALSE,2,1,1,1,0,0,0,0,0,1,0,0,0,0,1,2
+2025-11-14,vs North Carolina Central,W,97,53,Evan Smith,G,FALSE,2,3,1,0,1,0,0,0,0,0,1,1,0,0,1,2
+2025-11-14,vs North Carolina Central,W,97,53,Elijah Davis,G,FALSE,2,0,1,0,1,0,0,0,0,1,0,2,0,2,0,0
+2025-11-14,vs North Carolina Central,W,97,53,Ivan Matlekovic,C,FALSE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-11-14,vs North Carolina Central,W,97,53,Seth Trimble,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-18,vs Navy,W,73,61,Jarin Stevenson,F,TRUE,34,11,8,3,5,1,0,1,2,3,4,6,1,1,2,2
+2025-11-18,vs Navy,W,73,61,Luka Bogavac,G,TRUE,33,16,6,0,6,2,0,0,1,1,4,10,3,6,5,7
+2025-11-18,vs Navy,W,73,61,Henri Veesaar,C,TRUE,31,10,7,1,6,2,0,2,0,1,4,9,1,2,1,2
+2025-11-18,vs Navy,W,73,61,Kyan Evans,G,TRUE,30,3,5,0,5,6,0,0,3,2,1,9,1,8,0,0
+2025-11-18,vs Navy,W,73,61,Caleb Wilson,F,TRUE,27,23,12,2,10,1,4,3,3,4,9,13,0,1,5,7
+2025-11-18,vs Navy,W,73,61,Derek Dixon,G,FALSE,16,8,1,0,1,0,0,0,0,0,2,6,2,3,2,2
+2025-11-18,vs Navy,W,73,61,Jonathan Powell,G,FALSE,16,0,3,1,2,1,0,0,2,2,0,1,0,1,0,0
+2025-11-18,vs Navy,W,73,61,Zayden High,F,FALSE,6,0,1,1,0,1,0,0,0,1,0,1,0,0,0,0
+2025-11-18,vs Navy,W,73,61,James Brown,F,FALSE,4,2,0,0,0,1,0,1,1,2,0,0,0,0,2,2
+2025-11-18,vs Navy,W,73,61,Jaydon Young,G,FALSE,2,0,0,0,0,0,0,0,1,0,0,1,0,1,0,0
+2025-11-18,vs Navy,W,73,61,Isaiah Denis,G,FALSE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-11-18,vs Navy,W,73,61,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2025-11-18,vs Navy,W,73,61,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2025-11-18,vs Navy,W,73,61,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-18,vs Navy,W,73,61,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-18,vs Navy,W,73,61,Seth Trimble,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-25,vs St. Bonaventure,W,85,70,Henri Veesaar,C,TRUE,35,24,13,4,9,3,2,0,3,2,9,14,1,3,5,8
+2025-11-25,vs St. Bonaventure,W,85,70,Caleb Wilson,F,TRUE,32,18,12,3,9,1,0,0,2,0,4,12,0,0,10,10
+2025-11-25,vs St. Bonaventure,W,85,70,Jarin Stevenson,F,TRUE,31,9,5,1,4,2,0,1,1,1,4,8,0,3,1,3
+2025-11-25,vs St. Bonaventure,W,85,70,Luka Bogavac,G,TRUE,30,10,0,0,0,4,1,0,1,0,3,9,2,5,2,2
+2025-11-25,vs St. Bonaventure,W,85,70,Kyan Evans,G,TRUE,25,11,2,0,2,3,0,0,4,4,4,5,3,4,0,0
+2025-11-25,vs St. Bonaventure,W,85,70,Jonathan Powell,G,FALSE,18,1,2,1,1,0,1,0,0,3,0,1,0,1,1,2
+2025-11-25,vs St. Bonaventure,W,85,70,Derek Dixon,G,FALSE,16,7,1,0,1,3,0,0,1,2,2,3,1,1,2,2
+2025-11-25,vs St. Bonaventure,W,85,70,Zayden High,F,FALSE,8,2,1,1,0,0,1,0,1,1,1,2,0,0,0,0
+2025-11-25,vs St. Bonaventure,W,85,70,Jaydon Young,G,FALSE,3,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+2025-11-25,vs St. Bonaventure,W,85,70,James Brown,F,FALSE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-11-25,vs St. Bonaventure,W,85,70,Isaiah Denis,G,FALSE,1,3,0,0,0,0,0,0,0,0,1,1,1,1,0,0
+2025-11-25,vs St. Bonaventure,W,85,70,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2025-11-25,vs St. Bonaventure,W,85,70,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2025-11-25,vs St. Bonaventure,W,85,70,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-25,vs St. Bonaventure,W,85,70,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-25,vs St. Bonaventure,W,85,70,Seth Trimble,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-27,vs Michigan State,L,58,74,Luka Bogavac,G,TRUE,35,11,1,0,1,5,0,0,0,1,4,12,1,6,2,3
+2025-11-27,vs Michigan State,L,58,74,Caleb Wilson,F,TRUE,33,18,7,1,6,1,2,0,2,2,6,13,0,3,6,7
+2025-11-27,vs Michigan State,L,58,74,Kyan Evans,G,TRUE,33,4,1,0,1,2,0,0,2,1,1,7,0,5,2,2
+2025-11-27,vs Michigan State,L,58,74,Henri Veesaar,C,TRUE,29,13,6,2,4,0,1,1,1,3,6,9,1,2,0,1
+2025-11-27,vs Michigan State,L,58,74,Jarin Stevenson,F,TRUE,28,7,1,0,1,0,2,0,1,2,2,5,1,3,2,4
+2025-11-27,vs Michigan State,L,58,74,Jonathan Powell,G,FALSE,23,3,7,3,4,0,0,1,0,1,1,5,1,3,0,0
+2025-11-27,vs Michigan State,L,58,74,Derek Dixon,G,FALSE,8,0,1,1,0,1,0,0,1,1,0,2,0,1,0,0
+2025-11-27,vs Michigan State,L,58,74,James Brown,F,FALSE,7,0,1,0,1,0,0,0,1,2,0,0,0,0,0,0
+2025-11-27,vs Michigan State,L,58,74,Zayden High,F,FALSE,4,2,2,2,0,0,0,0,0,1,1,2,0,0,0,0
+2025-11-27,vs Michigan State,L,58,74,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2025-11-27,vs Michigan State,L,58,74,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2025-11-27,vs Michigan State,L,58,74,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-27,vs Michigan State,L,58,74,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-27,vs Michigan State,L,58,74,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-27,vs Michigan State,L,58,74,Seth Trimble,G,FALSE,,,,,,,,,,,,,,,,
+2025-11-27,vs Michigan State,L,58,74,Jaydon Young,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-02,@ Kentucky,W,67,64,Henri Veesaar,C,TRUE,36,17,10,4,6,0,0,0,2,3,8,12,0,1,1,1
+2025-12-02,@ Kentucky,W,67,64,Caleb Wilson,F,TRUE,35,15,12,6,6,6,2,1,2,3,5,19,0,2,5,8
+2025-12-02,@ Kentucky,W,67,64,Jarin Stevenson,F,TRUE,34,4,5,2,3,2,2,1,1,1,2,5,0,2,0,0
+2025-12-02,@ Kentucky,W,67,64,Luka Bogavac,G,TRUE,29,12,4,2,2,2,0,0,4,5,4,11,3,6,1,4
+2025-12-02,@ Kentucky,W,67,64,Derek Dixon,G,FALSE,24,9,3,1,2,2,0,0,2,1,3,8,1,4,2,2
+2025-12-02,@ Kentucky,W,67,64,Jonathan Powell,G,FALSE,21,6,2,2,0,0,1,0,0,2,2,3,2,3,0,0
+2025-12-02,@ Kentucky,W,67,64,Kyan Evans,G,TRUE,16,2,0,0,0,1,0,0,0,3,1,5,0,2,0,0
+2025-12-02,@ Kentucky,W,67,64,Zayden High,F,FALSE,4,2,1,0,1,0,0,0,1,1,1,1,0,0,0,0
+2025-12-02,@ Kentucky,W,67,64,Jaydon Young,G,FALSE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-12-02,@ Kentucky,W,67,64,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2025-12-02,@ Kentucky,W,67,64,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2025-12-02,@ Kentucky,W,67,64,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2025-12-02,@ Kentucky,W,67,64,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-02,@ Kentucky,W,67,64,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-02,@ Kentucky,W,67,64,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-02,@ Kentucky,W,67,64,Seth Trimble,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-07,vs Georgetown,W,81,61,Henri Veesaar,C,TRUE,37,18,15,2,13,3,0,3,2,4,6,11,2,3,4,7
+2025-12-07,vs Georgetown,W,81,61,Caleb Wilson,F,TRUE,35,20,14,3,11,1,0,1,2,2,7,12,0,1,6,6
+2025-12-07,vs Georgetown,W,81,61,Jarin Stevenson,F,TRUE,31,3,3,0,3,1,0,0,0,2,1,6,1,5,0,0
+2025-12-07,vs Georgetown,W,81,61,Luka Bogavac,G,TRUE,31,14,4,0,4,1,1,0,2,1,5,10,1,5,3,4
+2025-12-07,vs Georgetown,W,81,61,Derek Dixon,G,FALSE,27,14,3,0,3,3,0,0,1,0,5,7,3,5,1,2
+2025-12-07,vs Georgetown,W,81,61,Kyan Evans,G,TRUE,20,7,0,0,0,4,1,0,2,4,3,6,1,3,0,0
+2025-12-07,vs Georgetown,W,81,61,Jonathan Powell,G,FALSE,14,5,2,1,1,2,0,0,0,0,2,7,1,5,0,2
+2025-12-07,vs Georgetown,W,81,61,Zayden High,F,FALSE,3,0,1,0,1,0,0,0,0,1,0,1,0,1,0,0
+2025-12-07,vs Georgetown,W,81,61,Jaydon Young,G,FALSE,2,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+2025-12-07,vs Georgetown,W,81,61,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2025-12-07,vs Georgetown,W,81,61,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2025-12-07,vs Georgetown,W,81,61,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2025-12-07,vs Georgetown,W,81,61,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-07,vs Georgetown,W,81,61,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-07,vs Georgetown,W,81,61,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-07,vs Georgetown,W,81,61,Seth Trimble,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-13,vs South Carolina Upstate,W,80,62,Caleb Wilson,F,TRUE,32,20,11,2,9,3,1,2,2,1,6,7,1,1,7,13
+2025-12-13,vs South Carolina Upstate,W,80,62,Luka Bogavac,G,TRUE,32,15,5,2,3,5,0,0,2,0,6,11,3,6,0,0
+2025-12-13,vs South Carolina Upstate,W,80,62,Henri Veesaar,C,TRUE,30,14,9,0,9,2,2,0,0,2,5,11,1,3,3,4
+2025-12-13,vs South Carolina Upstate,W,80,62,Jonathan Powell,G,FALSE,24,17,1,1,0,0,2,0,0,1,6,9,3,6,2,3
+2025-12-13,vs South Carolina Upstate,W,80,62,Jarin Stevenson,F,TRUE,23,4,4,2,2,1,0,0,0,1,1,3,0,1,2,2
+2025-12-13,vs South Carolina Upstate,W,80,62,Kyan Evans,G,TRUE,23,2,2,0,2,5,0,0,0,0,1,5,0,1,0,0
+2025-12-13,vs South Carolina Upstate,W,80,62,Derek Dixon,G,FALSE,21,3,2,0,2,4,0,0,2,0,1,4,1,3,0,0
+2025-12-13,vs South Carolina Upstate,W,80,62,Jaydon Young,G,FALSE,7,3,1,0,1,0,0,1,0,0,1,2,1,2,0,0
+2025-12-13,vs South Carolina Upstate,W,80,62,James Brown,F,FALSE,5,2,1,0,1,0,0,0,0,0,1,2,0,0,0,0
+2025-12-13,vs South Carolina Upstate,W,80,62,Zayden High,F,FALSE,3,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+2025-12-13,vs South Carolina Upstate,W,80,62,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2025-12-13,vs South Carolina Upstate,W,80,62,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2025-12-13,vs South Carolina Upstate,W,80,62,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-13,vs South Carolina Upstate,W,80,62,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-13,vs South Carolina Upstate,W,80,62,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-13,vs South Carolina Upstate,W,80,62,Seth Trimble,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-16,vs East Tennessee State,W,77,58,Kyan Evans,G,TRUE,30,6,3,0,3,6,2,0,0,0,2,5,2,5,0,0
+2025-12-16,vs East Tennessee State,W,77,58,Caleb Wilson,F,TRUE,28,20,8,3,5,2,1,0,1,2,6,12,1,2,7,10
+2025-12-16,vs East Tennessee State,W,77,58,Henri Veesaar,C,TRUE,28,26,8,0,8,2,0,1,1,1,10,11,2,3,4,4
+2025-12-16,vs East Tennessee State,W,77,58,Jarin Stevenson,F,TRUE,24,6,2,0,2,4,0,1,2,3,3,5,0,2,0,0
+2025-12-16,vs East Tennessee State,W,77,58,Jonathan Powell,G,FALSE,24,5,1,0,1,1,0,0,1,0,2,8,1,6,0,0
+2025-12-16,vs East Tennessee State,W,77,58,Luka Bogavac,G,TRUE,20,2,2,0,2,1,0,0,0,3,1,2,0,1,0,0
+2025-12-16,vs East Tennessee State,W,77,58,Derek Dixon,G,FALSE,14,7,3,1,2,1,0,0,1,0,1,2,1,2,4,4
+2025-12-16,vs East Tennessee State,W,77,58,Jaydon Young,G,FALSE,13,3,1,0,1,0,0,0,0,1,1,2,1,2,0,0
+2025-12-16,vs East Tennessee State,W,77,58,James Brown,F,FALSE,7,2,3,2,1,0,0,0,0,4,1,1,0,0,0,5
+2025-12-16,vs East Tennessee State,W,77,58,Isaiah Denis,G,FALSE,5,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0
+2025-12-16,vs East Tennessee State,W,77,58,Zayden High,F,FALSE,3,0,3,0,3,1,0,0,1,0,0,0,0,0,0,0
+2025-12-16,vs East Tennessee State,W,77,58,John Holbrook,F,FALSE,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+2025-12-16,vs East Tennessee State,W,77,58,Ivan Matlekovic,C,FALSE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-12-16,vs East Tennessee State,W,77,58,Evan Smith,G,FALSE,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+2025-12-16,vs East Tennessee State,W,77,58,Elijah Davis,G,FALSE,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0
+2025-12-16,vs East Tennessee State,W,77,58,Seth Trimble,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-20,@ Ohio State,W,71,70,Seth Trimble,G,TRUE,36,17,2,0,2,3,0,0,1,2,6,13,3,5,2,3
+2025-12-20,@ Ohio State,W,71,70,Caleb Wilson,F,TRUE,34,20,15,5,10,2,0,3,2,3,9,16,0,0,2,5
+2025-12-20,@ Ohio State,W,71,70,Henri Veesaar,C,TRUE,32,17,10,3,7,5,0,1,2,4,7,12,2,5,1,3
+2025-12-20,@ Ohio State,W,71,70,Jarin Stevenson,F,FALSE,27,6,5,2,3,2,2,1,0,2,3,7,0,4,0,0
+2025-12-20,@ Ohio State,W,71,70,Derek Dixon,G,FALSE,24,3,2,0,2,4,1,0,1,0,1,5,1,3,0,0
+2025-12-20,@ Ohio State,W,71,70,Kyan Evans,G,TRUE,16,0,0,0,0,3,1,0,1,3,0,2,0,2,0,0
+2025-12-20,@ Ohio State,W,71,70,Jonathan Powell,G,FALSE,15,3,1,0,1,1,0,0,0,2,1,2,1,2,0,0
+2025-12-20,@ Ohio State,W,71,70,Luka Bogavac,G,TRUE,13,2,2,0,2,2,0,0,0,2,0,3,0,3,2,2
+2025-12-20,@ Ohio State,W,71,70,Jaydon Young,G,FALSE,3,3,0,0,0,0,0,0,0,1,1,3,1,3,0,0
+2025-12-20,@ Ohio State,W,71,70,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2025-12-20,@ Ohio State,W,71,70,Zayden High,F,FALSE,,,,,,,,,,,,,,,,
+2025-12-20,@ Ohio State,W,71,70,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2025-12-20,@ Ohio State,W,71,70,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2025-12-20,@ Ohio State,W,71,70,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-20,@ Ohio State,W,71,70,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-20,@ Ohio State,W,71,70,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-22,vs East Carolina,W,99,51,Henri Veesaar,C,TRUE,26,16,10,2,8,1,0,0,2,2,6,9,4,5,0,0
+2025-12-22,vs East Carolina,W,99,51,Seth Trimble,G,TRUE,26,12,4,0,4,5,1,0,1,1,5,12,1,3,1,2
+2025-12-22,vs East Carolina,W,99,51,Caleb Wilson,F,TRUE,24,21,12,6,6,1,3,4,4,2,7,11,0,0,7,13
+2025-12-22,vs East Carolina,W,99,51,Luka Bogavac,G,TRUE,24,15,4,2,2,2,0,0,1,0,5,9,1,3,4,5
+2025-12-22,vs East Carolina,W,99,51,Jonathan Powell,G,FALSE,19,7,3,1,2,4,2,0,1,2,2,6,2,5,1,2
+2025-12-22,vs East Carolina,W,99,51,Kyan Evans,G,TRUE,17,3,0,0,0,1,1,0,1,1,1,3,1,3,0,0
+2025-12-22,vs East Carolina,W,99,51,Jarin Stevenson,F,FALSE,17,6,2,0,2,0,0,1,1,0,1,1,0,0,4,4
+2025-12-22,vs East Carolina,W,99,51,Derek Dixon,G,FALSE,11,2,2,0,2,3,1,0,0,1,1,1,0,0,0,0
+2025-12-22,vs East Carolina,W,99,51,Jaydon Young,G,FALSE,10,4,2,0,2,0,1,0,1,0,1,3,1,3,1,2
+2025-12-22,vs East Carolina,W,99,51,Isaiah Denis,G,FALSE,8,6,1,0,1,1,0,0,0,1,2,4,1,2,1,2
+2025-12-22,vs East Carolina,W,99,51,James Brown,F,FALSE,7,0,1,0,1,0,1,0,0,3,0,0,0,0,0,0
+2025-12-22,vs East Carolina,W,99,51,Zayden High,F,FALSE,3,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+2025-12-22,vs East Carolina,W,99,51,John Holbrook,F,FALSE,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-12-22,vs East Carolina,W,99,51,Ivan Matlekovic,C,FALSE,2,2,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+2025-12-22,vs East Carolina,W,99,51,Evan Smith,G,FALSE,2,2,2,1,1,2,0,0,0,0,1,2,0,0,0,0
+2025-12-22,vs East Carolina,W,99,51,Elijah Davis,G,FALSE,2,3,0,0,0,0,0,0,0,0,1,1,1,1,0,0
+2025-12-30,vs Florida State,W,79,66,Caleb Wilson,F,TRUE,36,22,16,5,11,6,0,2,2,1,9,15,0,1,4,5
+2025-12-30,vs Florida State,W,79,66,Seth Trimble,G,TRUE,35,20,7,1,6,2,4,1,1,2,6,13,0,2,8,11
+2025-12-30,vs Florida State,W,79,66,Henri Veesaar,C,TRUE,29,12,12,6,6,3,1,0,3,3,6,7,0,0,0,2
+2025-12-30,vs Florida State,W,79,66,Jonathan Powell,G,FALSE,26,6,3,0,3,3,0,0,0,1,2,6,2,6,0,0
+2025-12-30,vs Florida State,W,79,66,Kyan Evans,G,TRUE,23,15,1,0,1,0,0,0,1,2,5,15,5,12,0,0
+2025-12-30,vs Florida State,W,79,66,Derek Dixon,G,FALSE,20,0,1,0,1,4,0,0,0,0,0,3,0,3,0,0
+2025-12-30,vs Florida State,W,79,66,Jarin Stevenson,F,FALSE,14,4,3,1,2,0,0,0,0,3,1,4,0,3,2,2
+2025-12-30,vs Florida State,W,79,66,Luka Bogavac,G,TRUE,13,0,1,1,0,0,0,0,1,1,0,5,0,2,0,0
+2025-12-30,vs Florida State,W,79,66,Jaydon Young,G,FALSE,4,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0
+2025-12-30,vs Florida State,W,79,66,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2025-12-30,vs Florida State,W,79,66,Zayden High,F,FALSE,,,,,,,,,,,,,,,,
+2025-12-30,vs Florida State,W,79,66,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2025-12-30,vs Florida State,W,79,66,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2025-12-30,vs Florida State,W,79,66,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-30,vs Florida State,W,79,66,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2025-12-30,vs Florida State,W,79,66,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-03,@ SMU,L,83,97,Seth Trimble,G,TRUE,36,22,3,2,1,5,0,0,0,2,8,16,3,7,3,7
+2026-01-03,@ SMU,L,83,97,Caleb Wilson,F,TRUE,34,13,7,1,6,4,2,0,3,1,6,11,0,1,1,2
+2026-01-03,@ SMU,L,83,97,Henri Veesaar,C,TRUE,32,14,6,2,4,2,0,1,2,4,4,11,2,4,4,4
+2026-01-03,@ SMU,L,83,97,Luka Bogavac,G,TRUE,29,8,4,1,3,6,1,0,1,0,2,4,2,4,2,2
+2026-01-03,@ SMU,L,83,97,Jarin Stevenson,F,FALSE,21,16,4,1,3,0,1,0,1,4,5,6,3,4,3,4
+2026-01-03,@ SMU,L,83,97,Derek Dixon,G,FALSE,17,3,0,0,0,3,0,0,0,0,1,5,1,4,0,0
+2026-01-03,@ SMU,L,83,97,Kyan Evans,G,TRUE,14,3,0,0,0,1,0,0,2,1,1,2,1,1,0,0
+2026-01-03,@ SMU,L,83,97,Jonathan Powell,G,FALSE,10,2,2,0,2,0,0,0,0,0,1,4,0,3,0,0
+2026-01-03,@ SMU,L,83,97,Jaydon Young,G,FALSE,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2026-01-03,@ SMU,L,83,97,Zayden High,F,FALSE,3,2,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+2026-01-03,@ SMU,L,83,97,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-03,@ SMU,L,83,97,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-03,@ SMU,L,83,97,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-01-03,@ SMU,L,83,97,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-03,@ SMU,L,83,97,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-03,@ SMU,L,83,97,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-10,vs Wake Forest,W,87,84,Caleb Wilson,F,TRUE,36,22,12,5,7,3,2,0,3,1,8,9,0,0,6,8
+2026-01-10,vs Wake Forest,W,87,84,Henri Veesaar,C,TRUE,34,25,9,4,5,4,1,1,1,2,9,10,2,3,5,7
+2026-01-10,vs Wake Forest,W,87,84,Seth Trimble,G,TRUE,33,10,3,2,1,4,2,1,4,1,3,7,0,1,4,6
+2026-01-10,vs Wake Forest,W,87,84,Kyan Evans,G,TRUE,22,4,0,0,0,4,1,0,2,2,1,6,1,6,1,3
+2026-01-10,vs Wake Forest,W,87,84,Jarin Stevenson,F,TRUE,21,4,2,1,1,1,2,0,1,2,1,6,0,2,2,2
+2026-01-10,vs Wake Forest,W,87,84,Jaydon Young,G,FALSE,19,12,1,0,1,2,0,0,0,1,4,6,3,5,1,2
+2026-01-10,vs Wake Forest,W,87,84,Derek Dixon,G,FALSE,13,4,1,0,1,1,0,0,1,1,1,5,1,4,1,2
+2026-01-10,vs Wake Forest,W,87,84,Jonathan Powell,G,FALSE,12,6,1,0,1,0,1,0,0,3,2,2,2,2,0,0
+2026-01-10,vs Wake Forest,W,87,84,Luka Bogavac,G,FALSE,9,0,0,0,0,1,1,0,2,0,0,4,0,3,0,0
+2026-01-10,vs Wake Forest,W,87,84,Isaiah Denis,G,FALSE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2026-01-10,vs Wake Forest,W,87,84,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-10,vs Wake Forest,W,87,84,Zayden High,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-10,vs Wake Forest,W,87,84,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-10,vs Wake Forest,W,87,84,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-01-10,vs Wake Forest,W,87,84,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-10,vs Wake Forest,W,87,84,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-14,@ Stanford,L,90,95,Caleb Wilson,F,TRUE,36,26,9,4,5,2,2,1,3,3,11,16,0,0,4,7
+2026-01-14,@ Stanford,L,90,95,Seth Trimble,G,TRUE,36,13,6,1,5,0,2,0,3,1,5,9,1,3,2,4
+2026-01-14,@ Stanford,L,90,95,Henri Veesaar,C,TRUE,32,26,6,1,5,1,0,1,2,3,9,12,2,2,6,11
+2026-01-14,@ Stanford,L,90,95,Kyan Evans,G,TRUE,28,3,1,0,1,2,0,0,1,3,1,5,1,4,0,0
+2026-01-14,@ Stanford,L,90,95,Jarin Stevenson,F,TRUE,27,7,3,0,3,0,0,0,1,4,1,1,1,1,4,6
+2026-01-14,@ Stanford,L,90,95,Luka Bogavac,G,FALSE,19,13,2,0,2,1,0,0,0,1,4,9,1,4,4,4
+2026-01-14,@ Stanford,L,90,95,Derek Dixon,G,FALSE,11,0,1,0,1,1,0,0,0,0,0,1,0,1,0,0
+2026-01-14,@ Stanford,L,90,95,Jaydon Young,G,FALSE,6,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0
+2026-01-14,@ Stanford,L,90,95,Jonathan Powell,G,FALSE,4,2,0,0,0,0,0,0,1,1,1,2,0,1,0,0
+2026-01-14,@ Stanford,L,90,95,Zayden High,F,FALSE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2026-01-14,@ Stanford,L,90,95,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-14,@ Stanford,L,90,95,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-14,@ Stanford,L,90,95,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-01-14,@ Stanford,L,90,95,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-14,@ Stanford,L,90,95,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-14,@ Stanford,L,90,95,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-17,@ California,L,78,84,Caleb Wilson,F,TRUE,34,17,5,2,3,4,4,2,1,3,6,12,0,1,5,6
+2026-01-17,@ California,L,78,84,Henri Veesaar,C,TRUE,33,14,10,2,8,2,2,1,3,5,5,11,1,6,3,8
+2026-01-17,@ California,L,78,84,Derek Dixon,G,TRUE,30,14,1,0,1,3,1,0,2,0,5,11,4,8,0,0
+2026-01-17,@ California,L,78,84,Seth Trimble,G,TRUE,29,12,2,0,2,4,1,0,2,2,2,6,1,2,7,8
+2026-01-17,@ California,L,78,84,Luka Bogavac,G,FALSE,20,7,5,0,5,2,1,0,0,0,3,5,1,2,0,0
+2026-01-17,@ California,L,78,84,Jaydon Young,G,FALSE,14,5,1,0,1,0,1,0,0,2,1,2,1,2,2,2
+2026-01-17,@ California,L,78,84,Jarin Stevenson,F,TRUE,11,0,1,1,0,0,0,1,1,2,0,1,0,1,0,0
+2026-01-17,@ California,L,78,84,Jonathan Powell,G,FALSE,11,3,3,0,3,0,0,0,0,0,1,1,1,1,0,2
+2026-01-17,@ California,L,78,84,Kyan Evans,G,FALSE,10,0,0,0,0,1,0,0,2,1,0,2,0,2,0,0
+2026-01-17,@ California,L,78,84,Zayden High,F,FALSE,8,6,1,1,0,0,0,0,0,0,3,5,0,2,0,2
+2026-01-17,@ California,L,78,84,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-17,@ California,L,78,84,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-17,@ California,L,78,84,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-01-17,@ California,L,78,84,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-17,@ California,L,78,84,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-17,@ California,L,78,84,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-21,vs Notre Dame,W,91,69,Caleb Wilson,F,TRUE,30,22,7,2,5,5,1,1,2,1,8,11,1,3,5,8
+2026-01-21,vs Notre Dame,W,91,69,Henri Veesaar,C,TRUE,29,15,12,2,10,1,0,2,1,1,6,10,1,3,2,5
+2026-01-21,vs Notre Dame,W,91,69,Derek Dixon,G,TRUE,27,11,3,1,2,2,0,0,1,2,4,6,3,5,0,0
+2026-01-21,vs Notre Dame,W,91,69,Luka Bogavac,G,FALSE,24,9,4,1,3,3,0,0,1,1,2,9,1,6,4,4
+2026-01-21,vs Notre Dame,W,91,69,Seth Trimble,G,TRUE,20,5,3,0,3,1,0,1,2,3,2,4,0,1,1,2
+2026-01-21,vs Notre Dame,W,91,69,Jonathan Powell,G,FALSE,20,5,3,0,3,3,0,0,0,1,2,5,1,4,0,0
+2026-01-21,vs Notre Dame,W,91,69,Jarin Stevenson,F,FALSE,16,8,5,0,5,1,1,1,0,1,2,3,2,2,2,2
+2026-01-21,vs Notre Dame,W,91,69,Jaydon Young,G,TRUE,14,3,3,0,3,1,0,0,1,4,1,4,1,4,0,0
+2026-01-21,vs Notre Dame,W,91,69,Kyan Evans,G,FALSE,10,9,0,0,0,1,0,0,0,1,3,5,3,5,0,0
+2026-01-21,vs Notre Dame,W,91,69,Zayden High,F,FALSE,4,2,1,1,0,0,0,0,0,0,1,2,0,1,0,0
+2026-01-21,vs Notre Dame,W,91,69,Isaiah Denis,G,FALSE,3,0,0,0,0,0,1,0,0,1,0,1,0,0,0,0
+2026-01-21,vs Notre Dame,W,91,69,John Holbrook,F,FALSE,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+2026-01-21,vs Notre Dame,W,91,69,Evan Smith,G,FALSE,1,2,1,1,0,0,0,0,0,0,0,0,0,0,2,2
+2026-01-21,vs Notre Dame,W,91,69,Elijah Davis,G,FALSE,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+2026-01-21,vs Notre Dame,W,91,69,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-21,vs Notre Dame,W,91,69,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-01-24,@ Virginia,W,85,80,Caleb Wilson,F,TRUE,34,20,4,1,3,2,2,2,1,2,8,12,0,0,4,6
+2026-01-24,@ Virginia,W,85,80,Seth Trimble,G,TRUE,34,16,5,3,2,2,2,0,0,1,5,6,2,2,4,6
+2026-01-24,@ Virginia,W,85,80,Derek Dixon,G,TRUE,33,11,4,1,3,7,0,0,1,1,4,11,2,3,1,2
+2026-01-24,@ Virginia,W,85,80,Henri Veesaar,C,TRUE,29,7,1,1,0,2,0,1,1,4,3,8,1,3,0,0
+2026-01-24,@ Virginia,W,85,80,Luka Bogavac,G,FALSE,28,14,1,0,1,1,0,0,0,0,4,7,3,5,3,5
+2026-01-24,@ Virginia,W,85,80,Jarin Stevenson,F,FALSE,16,17,1,1,0,0,0,0,0,3,6,9,2,4,3,3
+2026-01-24,@ Virginia,W,85,80,Jonathan Powell,G,FALSE,10,0,7,1,6,2,0,0,0,0,0,1,0,1,0,0
+2026-01-24,@ Virginia,W,85,80,Jaydon Young,G,TRUE,7,0,2,0,2,0,1,0,0,1,0,2,0,1,0,0
+2026-01-24,@ Virginia,W,85,80,Kyan Evans,G,FALSE,7,0,0,0,0,1,0,0,1,2,0,4,0,3,0,0
+2026-01-24,@ Virginia,W,85,80,Zayden High,F,FALSE,2,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+2026-01-24,@ Virginia,W,85,80,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-24,@ Virginia,W,85,80,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-24,@ Virginia,W,85,80,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-01-24,@ Virginia,W,85,80,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-24,@ Virginia,W,85,80,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-24,@ Virginia,W,85,80,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-31,@ Georgia Tech,W,91,75,Caleb Wilson,F,TRUE,30,22,6,2,4,5,1,1,1,1,9,15,1,3,3,3
+2026-01-31,@ Georgia Tech,W,91,75,Henri Veesaar,C,TRUE,30,20,12,4,8,1,2,4,0,4,8,15,1,4,3,3
+2026-01-31,@ Georgia Tech,W,91,75,Seth Trimble,G,TRUE,30,18,4,2,2,2,1,0,0,1,8,14,1,2,1,1
+2026-01-31,@ Georgia Tech,W,91,75,Luka Bogavac,G,FALSE,26,16,1,1,0,3,1,0,0,2,6,10,3,7,1,1
+2026-01-31,@ Georgia Tech,W,91,75,Derek Dixon,G,TRUE,24,5,2,0,2,3,1,0,1,0,1,7,1,5,2,2
+2026-01-31,@ Georgia Tech,W,91,75,Jarin Stevenson,F,FALSE,22,7,6,2,4,2,1,0,0,1,3,6,0,1,1,2
+2026-01-31,@ Georgia Tech,W,91,75,Kyan Evans,G,FALSE,16,3,2,0,2,3,2,0,0,1,1,6,1,6,0,0
+2026-01-31,@ Georgia Tech,W,91,75,Jaydon Young,G,TRUE,10,0,2,1,1,2,0,0,0,1,0,1,0,1,0,0
+2026-01-31,@ Georgia Tech,W,91,75,Jonathan Powell,G,FALSE,10,0,1,0,1,0,0,0,0,0,0,3,0,2,0,0
+2026-01-31,@ Georgia Tech,W,91,75,Zayden High,F,FALSE,2,0,0,0,0,0,1,0,0,0,0,2,0,0,0,0
+2026-01-31,@ Georgia Tech,W,91,75,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-31,@ Georgia Tech,W,91,75,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-01-31,@ Georgia Tech,W,91,75,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-01-31,@ Georgia Tech,W,91,75,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-31,@ Georgia Tech,W,91,75,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-01-31,@ Georgia Tech,W,91,75,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-02,vs Syracuse,W,87,77,Caleb Wilson,F,TRUE,32,22,9,3,6,1,1,0,4,2,6,14,0,1,10,13
+2026-02-02,vs Syracuse,W,87,77,Seth Trimble,G,TRUE,32,9,5,1,4,1,0,0,1,0,2,7,1,2,4,6
+2026-02-02,vs Syracuse,W,87,77,Derek Dixon,G,TRUE,31,8,2,0,2,3,0,0,3,3,2,4,1,3,3,3
+2026-02-02,vs Syracuse,W,87,77,Henri Veesaar,C,TRUE,30,17,11,4,7,4,2,1,1,2,7,11,1,2,2,4
+2026-02-02,vs Syracuse,W,87,77,Luka Bogavac,G,FALSE,23,10,1,0,1,2,0,0,2,2,4,6,1,1,1,1
+2026-02-02,vs Syracuse,W,87,77,Jarin Stevenson,F,FALSE,21,7,4,1,3,1,0,0,0,2,2,6,1,3,2,4
+2026-02-02,vs Syracuse,W,87,77,Jonathan Powell,G,FALSE,13,12,1,1,0,0,0,0,0,5,4,5,3,4,1,2
+2026-02-02,vs Syracuse,W,87,77,Jaydon Young,G,TRUE,9,2,2,1,1,2,0,0,0,0,0,2,0,1,2,2
+2026-02-02,vs Syracuse,W,87,77,Kyan Evans,G,FALSE,8,0,2,0,2,2,0,0,0,3,0,1,0,1,0,0
+2026-02-02,vs Syracuse,W,87,77,Zayden High,F,FALSE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2026-02-02,vs Syracuse,W,87,77,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-02,vs Syracuse,W,87,77,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-02,vs Syracuse,W,87,77,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-02-02,vs Syracuse,W,87,77,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-02,vs Syracuse,W,87,77,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-02,vs Syracuse,W,87,77,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-07,vs Duke,W,71,68,Caleb Wilson,F,TRUE,40,23,4,0,4,2,2,1,0,1,8,12,1,2,6,6
+2026-02-07,vs Duke,W,71,68,Henri Veesaar,C,TRUE,35,13,11,2,9,1,0,1,1,0,6,9,1,2,0,0
+2026-02-07,vs Duke,W,71,68,Derek Dixon,G,TRUE,33,8,3,0,3,4,0,0,3,1,3,8,2,4,0,0
+2026-02-07,vs Duke,W,71,68,Seth Trimble,G,TRUE,32,16,2,0,2,0,3,1,1,3,5,7,1,1,5,8
+2026-02-07,vs Duke,W,71,68,Jarin Stevenson,F,TRUE,25,5,1,1,0,1,0,0,0,1,2,6,1,3,0,0
+2026-02-07,vs Duke,W,71,68,Jonathan Powell,G,FALSE,15,3,1,0,1,0,0,0,0,0,1,3,1,2,0,0
+2026-02-07,vs Duke,W,71,68,Luka Bogavac,G,FALSE,13,3,2,0,2,0,0,0,1,0,1,7,1,4,0,0
+2026-02-07,vs Duke,W,71,68,Kyan Evans,G,FALSE,6,0,0,0,0,1,0,0,0,1,0,2,0,1,0,0
+2026-02-07,vs Duke,W,71,68,Jaydon Young,G,FALSE,1,0,1,0,1,0,0,0,1,0,0,1,0,0,0,0
+2026-02-07,vs Duke,W,71,68,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-07,vs Duke,W,71,68,Zayden High,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-07,vs Duke,W,71,68,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-07,vs Duke,W,71,68,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-02-07,vs Duke,W,71,68,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-07,vs Duke,W,71,68,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-07,vs Duke,W,71,68,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-10,@ Miami,L,66,75,Henri Veesaar,C,TRUE,33,11,6,1,5,2,1,0,0,4,5,12,1,4,0,0
+2026-02-10,@ Miami,L,66,75,Seth Trimble,G,TRUE,27,4,1,1,0,3,0,0,0,2,0,5,0,3,4,4
+2026-02-10,@ Miami,L,66,75,Caleb Wilson,F,TRUE,26,12,6,1,5,0,0,3,2,1,4,10,0,1,4,6
+2026-02-10,@ Miami,L,66,75,Jarin Stevenson,F,TRUE,26,13,6,2,4,0,0,0,1,4,6,10,1,3,0,0
+2026-02-10,@ Miami,L,66,75,Derek Dixon,G,TRUE,20,2,0,0,0,4,1,0,4,2,1,9,0,6,0,0
+2026-02-10,@ Miami,L,66,75,Jonathan Powell,G,FALSE,20,5,5,0,5,1,2,0,0,1,2,4,1,2,0,0
+2026-02-10,@ Miami,L,66,75,Kyan Evans,G,FALSE,19,8,0,0,0,4,0,0,1,1,3,4,2,3,0,0
+2026-02-10,@ Miami,L,66,75,Luka Bogavac,G,FALSE,11,6,0,0,0,1,0,0,1,0,2,5,2,3,0,0
+2026-02-10,@ Miami,L,66,75,Jaydon Young,G,FALSE,11,3,2,0,2,1,0,0,1,1,1,3,1,2,0,0
+2026-02-10,@ Miami,L,66,75,Zayden High,F,FALSE,7,2,5,0,5,0,1,0,0,2,1,1,0,0,0,0
+2026-02-10,@ Miami,L,66,75,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-10,@ Miami,L,66,75,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-10,@ Miami,L,66,75,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-02-10,@ Miami,L,66,75,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-10,@ Miami,L,66,75,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-10,@ Miami,L,66,75,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-14,vs Pittsburgh,W,79,65,Jarin Stevenson,F,TRUE,36,19,3,1,2,2,0,1,0,0,6,7,3,4,4,4
+2026-02-14,vs Pittsburgh,W,79,65,Seth Trimble,G,TRUE,35,19,3,2,1,0,2,0,2,1,5,13,0,2,9,11
+2026-02-14,vs Pittsburgh,W,79,65,Luka Bogavac,G,TRUE,34,15,1,0,1,4,1,0,1,1,6,15,3,7,0,0
+2026-02-14,vs Pittsburgh,W,79,65,Zayden High,F,TRUE,32,15,7,1,6,2,1,0,0,4,7,11,0,2,1,2
+2026-02-14,vs Pittsburgh,W,79,65,Derek Dixon,G,TRUE,30,3,7,0,7,7,1,0,1,1,1,5,1,3,0,0
+2026-02-14,vs Pittsburgh,W,79,65,Jonathan Powell,G,FALSE,15,5,2,0,2,1,0,0,0,1,2,3,1,2,0,0
+2026-02-14,vs Pittsburgh,W,79,65,Kyan Evans,G,FALSE,10,0,0,0,0,2,0,0,0,0,0,1,0,1,0,0
+2026-02-14,vs Pittsburgh,W,79,65,Jaydon Young,G,FALSE,8,3,3,1,2,0,0,0,0,1,1,5,1,4,0,0
+2026-02-14,vs Pittsburgh,W,79,65,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-14,vs Pittsburgh,W,79,65,Caleb Wilson,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-14,vs Pittsburgh,W,79,65,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-14,vs Pittsburgh,W,79,65,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-02-14,vs Pittsburgh,W,79,65,Henri Veesaar,C,FALSE,,,,,,,,,,,,,,,,
+2026-02-14,vs Pittsburgh,W,79,65,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-14,vs Pittsburgh,W,79,65,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-14,vs Pittsburgh,W,79,65,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-17,@ NC State,L,58,82,Jarin Stevenson,F,TRUE,35,13,9,5,4,1,0,1,0,1,4,7,0,3,5,5
+2026-02-17,@ NC State,L,58,82,Zayden High,F,TRUE,30,13,10,4,6,1,0,2,4,5,4,6,0,1,5,8
+2026-02-17,@ NC State,L,58,82,Luka Bogavac,G,TRUE,27,9,3,2,1,0,0,0,3,1,3,8,2,5,1,2
+2026-02-17,@ NC State,L,58,82,Seth Trimble,G,TRUE,27,4,3,2,1,1,0,0,1,3,1,9,0,3,2,4
+2026-02-17,@ NC State,L,58,82,Jonathan Powell,G,FALSE,27,9,5,1,4,0,0,0,1,2,3,8,1,4,2,2
+2026-02-17,@ NC State,L,58,82,Derek Dixon,G,TRUE,21,5,3,1,2,2,0,0,2,2,2,12,1,9,0,0
+2026-02-17,@ NC State,L,58,82,Jaydon Young,G,FALSE,16,5,2,0,2,1,0,0,0,2,2,6,1,5,0,0
+2026-02-17,@ NC State,L,58,82,Kyan Evans,G,FALSE,15,0,1,0,1,3,0,0,1,0,0,2,0,2,0,0
+2026-02-17,@ NC State,L,58,82,Isaiah Denis,G,FALSE,2,0,1,0,1,0,0,0,0,0,0,2,0,1,0,0
+2026-02-17,@ NC State,L,58,82,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-17,@ NC State,L,58,82,Caleb Wilson,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-17,@ NC State,L,58,82,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-17,@ NC State,L,58,82,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-02-17,@ NC State,L,58,82,Henri Veesaar,C,FALSE,,,,,,,,,,,,,,,,
+2026-02-17,@ NC State,L,58,82,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-17,@ NC State,L,58,82,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-21,@ Syracuse,W,77,64,Derek Dixon,G,TRUE,32,7,4,1,3,4,1,0,1,1,2,7,1,4,2,2
+2026-02-21,@ Syracuse,W,77,64,Jarin Stevenson,F,TRUE,31,7,4,1,3,1,1,1,1,2,2,7,0,2,3,6
+2026-02-21,@ Syracuse,W,77,64,Luka Bogavac,G,TRUE,31,13,6,1,5,2,0,0,0,1,5,10,0,2,3,7
+2026-02-21,@ Syracuse,W,77,64,Seth Trimble,G,TRUE,30,13,5,0,5,2,2,0,1,2,5,7,0,0,3,7
+2026-02-21,@ Syracuse,W,77,64,Henri Veesaar,C,TRUE,26,19,3,0,3,1,0,3,3,2,9,13,1,3,0,0
+2026-02-21,@ Syracuse,W,77,64,Zayden High,F,FALSE,19,9,11,3,8,0,1,0,3,5,2,4,1,1,4,6
+2026-02-21,@ Syracuse,W,77,64,Jonathan Powell,G,FALSE,17,6,1,1,0,0,0,0,0,2,2,5,2,3,0,0
+2026-02-21,@ Syracuse,W,77,64,Kyan Evans,G,FALSE,8,3,1,0,1,0,0,0,1,3,1,1,1,1,0,0
+2026-02-21,@ Syracuse,W,77,64,Jaydon Young,G,FALSE,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2026-02-21,@ Syracuse,W,77,64,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-21,@ Syracuse,W,77,64,Caleb Wilson,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-21,@ Syracuse,W,77,64,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-21,@ Syracuse,W,77,64,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-02-21,@ Syracuse,W,77,64,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-21,@ Syracuse,W,77,64,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-21,@ Syracuse,W,77,64,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-23,vs Louisville,W,77,74,Seth Trimble,G,TRUE,37,30,4,2,2,4,1,0,3,3,11,16,1,3,7,11
+2026-02-23,vs Louisville,W,77,74,Jarin Stevenson,F,TRUE,33,9,7,2,5,1,2,2,1,2,3,6,2,4,1,4
+2026-02-23,vs Louisville,W,77,74,Henri Veesaar,C,TRUE,30,12,2,0,2,0,1,0,0,2,6,12,0,2,0,1
+2026-02-23,vs Louisville,W,77,74,Luka Bogavac,G,TRUE,29,12,3,0,3,1,0,0,0,2,5,10,2,5,0,0
+2026-02-23,vs Louisville,W,77,74,Derek Dixon,G,TRUE,24,7,1,0,1,1,0,0,2,1,2,4,2,4,1,2
+2026-02-23,vs Louisville,W,77,74,Zayden High,F,FALSE,16,4,6,2,4,3,1,1,2,1,2,5,0,2,0,1
+2026-02-23,vs Louisville,W,77,74,Kyan Evans,G,FALSE,16,3,1,0,1,3,0,0,0,0,1,2,1,1,0,0
+2026-02-23,vs Louisville,W,77,74,Jonathan Powell,G,FALSE,10,0,1,0,1,0,0,0,1,1,0,0,0,0,0,0
+2026-02-23,vs Louisville,W,77,74,Jaydon Young,G,FALSE,5,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0
+2026-02-23,vs Louisville,W,77,74,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-23,vs Louisville,W,77,74,Caleb Wilson,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-23,vs Louisville,W,77,74,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-23,vs Louisville,W,77,74,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-02-23,vs Louisville,W,77,74,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-23,vs Louisville,W,77,74,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-23,vs Louisville,W,77,74,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-28,vs Virginia Tech,W,89,82,Seth Trimble,G,TRUE,35,20,2,1,1,4,1,0,2,3,7,12,1,1,5,8
+2026-02-28,vs Virginia Tech,W,89,82,Henri Veesaar,C,TRUE,33,26,7,3,4,2,1,1,0,1,11,20,2,7,2,3
+2026-02-28,vs Virginia Tech,W,89,82,Jarin Stevenson,F,TRUE,25,4,4,1,3,0,0,0,4,5,2,3,0,0,0,0
+2026-02-28,vs Virginia Tech,W,89,82,Kyan Evans,G,FALSE,24,5,2,0,2,3,1,0,1,2,1,2,1,2,2,2
+2026-02-28,vs Virginia Tech,W,89,82,Jonathan Powell,G,FALSE,23,15,5,1,4,1,1,0,0,1,4,5,4,5,3,5
+2026-02-28,vs Virginia Tech,W,89,82,Zayden High,F,FALSE,21,12,5,2,3,1,1,0,2,0,2,3,0,1,8,8
+2026-02-28,vs Virginia Tech,W,89,82,Luka Bogavac,G,TRUE,19,5,3,1,2,1,0,0,3,0,1,3,0,2,3,4
+2026-02-28,vs Virginia Tech,W,89,82,Derek Dixon,G,TRUE,17,2,1,0,1,3,0,0,0,0,1,4,0,2,0,0
+2026-02-28,vs Virginia Tech,W,89,82,Jaydon Young,G,FALSE,3,0,1,0,1,1,0,1,0,1,0,0,0,0,0,0
+2026-02-28,vs Virginia Tech,W,89,82,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-28,vs Virginia Tech,W,89,82,Caleb Wilson,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-28,vs Virginia Tech,W,89,82,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-02-28,vs Virginia Tech,W,89,82,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-02-28,vs Virginia Tech,W,89,82,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-28,vs Virginia Tech,W,89,82,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-02-28,vs Virginia Tech,W,89,82,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-03-03,vs Clemson,W,67,63,Seth Trimble,G,TRUE,38,9,4,0,4,1,1,0,1,1,2,10,1,4,4,6
+2026-03-03,vs Clemson,W,67,63,Jarin Stevenson,F,TRUE,35,9,10,3,7,3,1,1,2,1,2,3,1,2,4,5
+2026-03-03,vs Clemson,W,67,63,Derek Dixon,G,TRUE,31,9,1,0,1,2,2,0,1,1,3,7,3,4,0,0
+2026-03-03,vs Clemson,W,67,63,Henri Veesaar,C,TRUE,29,13,6,0,6,4,0,1,1,5,6,9,0,1,1,2
+2026-03-03,vs Clemson,W,67,63,Luka Bogavac,G,FALSE,23,20,1,0,1,3,0,0,2,3,6,14,6,10,2,2
+2026-03-03,vs Clemson,W,67,63,Jonathan Powell,G,FALSE,19,3,5,1,4,0,2,0,0,0,1,5,1,3,0,0
+2026-03-03,vs Clemson,W,67,63,Zayden High,F,FALSE,14,4,5,2,3,0,0,0,0,1,2,7,0,1,0,0
+2026-03-03,vs Clemson,W,67,63,Kyan Evans,G,FALSE,8,0,0,0,0,0,0,0,1,3,0,3,0,2,0,0
+2026-03-03,vs Clemson,W,67,63,Elijah Davis,G,TRUE,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2026-03-03,vs Clemson,W,67,63,Jaydon Young,G,FALSE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2026-03-03,vs Clemson,W,67,63,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-03-03,vs Clemson,W,67,63,Caleb Wilson,F,FALSE,,,,,,,,,,,,,,,,
+2026-03-03,vs Clemson,W,67,63,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-03-03,vs Clemson,W,67,63,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-03-03,vs Clemson,W,67,63,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-03-03,vs Clemson,W,67,63,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-03-07,@ Duke,L,61,76,Seth Trimble,G,TRUE,38,10,2,1,1,6,0,1,2,3,5,11,0,3,0,0
+2026-03-07,@ Duke,L,61,76,Jarin Stevenson,F,TRUE,33,10,9,1,8,0,0,2,1,2,4,9,0,3,2,2
+2026-03-07,@ Duke,L,61,76,Henri Veesaar,C,TRUE,33,11,9,2,7,3,0,1,2,1,5,7,1,2,0,0
+2026-03-07,@ Duke,L,61,76,Derek Dixon,G,TRUE,32,17,1,0,1,3,1,0,0,2,5,9,5,8,2,2
+2026-03-07,@ Duke,L,61,76,Luka Bogavac,G,TRUE,22,6,1,0,1,1,0,0,4,2,2,6,2,4,0,0
+2026-03-07,@ Duke,L,61,76,Zayden High,F,FALSE,14,5,2,0,2,1,1,1,1,2,2,4,1,1,0,0
+2026-03-07,@ Duke,L,61,76,Jonathan Powell,G,FALSE,12,0,1,1,0,0,1,0,2,0,0,4,0,1,0,0
+2026-03-07,@ Duke,L,61,76,Kyan Evans,G,FALSE,8,0,2,0,2,0,0,0,2,2,0,1,0,1,0,0
+2026-03-07,@ Duke,L,61,76,Jaydon Young,G,FALSE,8,2,0,0,0,0,1,0,0,1,1,2,0,1,0,0
+2026-03-07,@ Duke,L,61,76,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-03-07,@ Duke,L,61,76,Caleb Wilson,F,FALSE,,,,,,,,,,,,,,,,
+2026-03-07,@ Duke,L,61,76,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-03-07,@ Duke,L,61,76,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-03-07,@ Duke,L,61,76,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-03-07,@ Duke,L,61,76,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-03-07,@ Duke,L,61,76,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-03-12,vs Clemson,L,79,80,Henri Veesaar,C,TRUE,36,28,17,5,12,2,0,2,6,3,10,16,3,6,5,7
+2026-03-12,vs Clemson,L,79,80,Jarin Stevenson,F,TRUE,35,12,7,1,6,0,0,2,0,2,4,11,2,6,2,3
+2026-03-12,vs Clemson,L,79,80,Derek Dixon,G,TRUE,33,16,3,0,3,2,2,0,1,1,6,9,4,6,0,0
+2026-03-12,vs Clemson,L,79,80,Seth Trimble,G,TRUE,31,13,3,1,2,8,1,0,1,3,6,11,0,2,1,3
+2026-03-12,vs Clemson,L,79,80,Luka Bogavac,G,TRUE,30,5,1,0,1,2,0,0,1,3,1,6,1,4,2,2
+2026-03-12,vs Clemson,L,79,80,Jaydon Young,G,FALSE,12,0,0,0,0,0,0,0,0,1,0,3,0,2,0,0
+2026-03-12,vs Clemson,L,79,80,Jonathan Powell,G,FALSE,10,3,1,1,0,1,0,0,0,2,1,3,1,3,0,2
+2026-03-12,vs Clemson,L,79,80,Zayden High,F,FALSE,7,2,2,0,2,0,0,0,0,2,1,1,0,0,0,0
+2026-03-12,vs Clemson,L,79,80,Kyan Evans,G,FALSE,6,0,0,0,0,0,0,0,1,1,0,1,0,1,0,0
+2026-03-12,vs Clemson,L,79,80,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-03-12,vs Clemson,L,79,80,Caleb Wilson,F,FALSE,,,,,,,,,,,,,,,,
+2026-03-12,vs Clemson,L,79,80,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-03-12,vs Clemson,L,79,80,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-03-12,vs Clemson,L,79,80,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-03-12,vs Clemson,L,79,80,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-03-12,vs Clemson,L,79,80,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
+2026-03-19,vs VCU,L,78,82,Seth Trimble,G,TRUE,43,15,8,1,7,6,5,0,1,4,5,11,1,4,4,7
+2026-03-19,vs VCU,L,78,82,Henri Veesaar,C,TRUE,42,26,10,2,8,4,1,0,3,2,9,18,3,6,5,9
+2026-03-19,vs VCU,L,78,82,Derek Dixon,G,TRUE,41,11,5,1,4,6,0,0,2,2,4,12,3,7,0,0
+2026-03-19,vs VCU,L,78,82,Luka Bogavac,G,TRUE,32,8,3,1,2,2,1,0,1,2,4,11,0,4,0,0
+2026-03-19,vs VCU,L,78,82,Jarin Stevenson,F,TRUE,31,11,5,1,4,0,0,1,0,4,4,9,1,3,2,3
+2026-03-19,vs VCU,L,78,82,Jonathan Powell,G,FALSE,20,3,4,0,4,0,0,0,0,2,1,6,0,5,1,1
+2026-03-19,vs VCU,L,78,82,Zayden High,F,FALSE,7,4,4,1,3,0,0,0,0,0,2,3,0,0,0,0
+2026-03-19,vs VCU,L,78,82,Jaydon Young,G,FALSE,5,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+2026-03-19,vs VCU,L,78,82,Kyan Evans,G,FALSE,4,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+2026-03-19,vs VCU,L,78,82,John Holbrook,F,FALSE,,,,,,,,,,,,,,,,
+2026-03-19,vs VCU,L,78,82,Caleb Wilson,F,FALSE,,,,,,,,,,,,,,,,
+2026-03-19,vs VCU,L,78,82,James Brown,F,FALSE,,,,,,,,,,,,,,,,
+2026-03-19,vs VCU,L,78,82,Ivan Matlekovic,C,FALSE,,,,,,,,,,,,,,,,
+2026-03-19,vs VCU,L,78,82,Evan Smith,G,FALSE,,,,,,,,,,,,,,,,
+2026-03-19,vs VCU,L,78,82,Isaiah Denis,G,FALSE,,,,,,,,,,,,,,,,
+2026-03-19,vs VCU,L,78,82,Elijah Davis,G,FALSE,,,,,,,,,,,,,,,,
