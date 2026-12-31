@@ -1,6 +1,6 @@
 # Julia Montgomery: data projects
 
-I'm a dual-degree student at UNC Chapel Hill, finishing a B.A. in Media and Journalism and an M.S. in Management in May 2027. I use data to work out what is going on with customers and audiences, then explain it clearly.
+I'm a master's student at UNC Chapel Hill, finishing an M.S. in Management in May 2027. I use data to work out what is going on with customers and audiences, then explain it clearly.
 
 | Project | Question | Tools |
 |---|---|---|
