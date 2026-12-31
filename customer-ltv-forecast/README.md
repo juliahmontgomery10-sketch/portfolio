@@ -6,6 +6,8 @@ Studio North is the subscription business used in a class forecasting challenge.
 
 **My forecast: $1,050,473.**
 
+**Result:** My professor scored our error at 4.68%, lower than the 5.13% for his own benchmark model.
+
 ## What I found
 
 **Why people joined matters most.** Members who joined to save time had twice the churn odds of members who joined to build a skill. Members who came from search had 1.2 times the churn odds of members who came through a partner. Age, household type and region made no clear difference.
@@ -30,7 +32,7 @@ I hid the most recent 12, 6 and 3 months of data in turn, forecast them and comp
 
 ## Limits
 
-- I compared more than 30 model versions on the same three tests, so 4.2% is probably a little optimistic.
+- I compared more than 30 model versions on the same three tests, so the 4.2% from my own testing is a little optimistic. My professor's 4.68% is the better measure.
 - The forecast assumes add-on and upgrade trends continue. Without them, the total drops 5.8% to $989,213.
 
 ## In this folder
