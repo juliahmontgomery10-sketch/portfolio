@@ -5,6 +5,7 @@ I'm a master's student at UNC Chapel Hill, finishing an M.S. in Management in Ma
 | Project | Question | Tools |
 |---|---|---|
 | [Customer value forecast](customer-ltv-forecast) | How much profit will a subscription business's current customers bring in next year? | Python, pandas, SciPy |
+| [Studio North replay dashboard](studio-north-replay) | What could a company have known about its customers each month? | JavaScript, Python, DuckDB |
 | [Tar Heels scoring analysis](unc-basketball) | Who carried UNC men's basketball in 2025-26? | R, dplyr, ggplot2, hoopR, Flourish |
 
 ## Customer value forecast
@@ -12,6 +13,12 @@ I'm a master's student at UNC Chapel Hill, finishing an M.S. in Management in Ma
 A class assignment where I built our team's entry with Claude. It predicts 2026 profit from about 5,700 customers of a subscription business. In tests on past data, average error was 4.2%, compared with 28.5% for the example model provided with the assignment. The main finding for a marketer: why someone joined predicts whether they stay, and their demographics don't. Our model even beat our professor, whose model had an average error of 5%! 
 
 ![Bar chart of forecast error for five models. The example model is at 28.5% and the final model is at 4.2%.](customer-ltv-forecast/charts/01_forecast_error.png)
+
+## Studio North replay dashboard
+
+An interactive dashboard for the same subscription business. Pick any month from January 2024 to December 2025 to see only what the company could have known then: who was staying, whether new customers were paying back their cost and where to spend next.
+
+[![Screenshot of the replay dashboard set to December 2025](studio-north-replay/charts/dashboard.png)](studio-north-replay)
 
 ## Tar Heels scoring analysis
 

@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio North Replay</title>
+<style>
+:root{
+  color-scheme:light;
+  --page:#f6f5f1; --surface:#ffffff; --surface-2:#faf9f6; --ink:#141413; --ink-2:#55534e; --muted:#8a8780;
+  --grid:#e6e4dc; --axis:#c9c7bc; --ring:rgba(20,20,19,.08); --shadow:0 1px 2px rgba(20,20,19,.04),0 4px 16px rgba(20,20,19,.04);
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100;
+  --seq-lo:#eef4fc; --seq-hi:#5e9ce8; --fc-fill:#d6e7fc;
+  --good:#1a7f37; --good-bg:#e6f4ea; --bad:#b3261e; --bad-bg:#fbe9e7; --warn-bg:#fff6e0;
+  --accent:#2a78d6; --accent-bg:#eaf2fd; --chip:#efede7;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --page:#0f0f0e; --surface:#1a1a19; --surface-2:#211f1e; --ink:#f0efec; --ink-2:#c3c2b7; --muted:#8f8c84;
+    --grid:#2c2c2a; --axis:#44433f; --ring:rgba(255,255,255,.08); --shadow:none;
+    --s1:#4a93ea; --s2:#e2672f; --s3:#22b07f; --s4:#d4980a;
+    --seq-lo:#1b2531; --seq-hi:#2367b8; --fc-fill:#1b3b63;
+    --good:#4cc76a; --good-bg:#15301c; --bad:#f07b74; --bad-bg:#3a1a18; --warn-bg:#33290f;
+    --accent:#5a9df0; --accent-bg:#17283d; --chip:#2a2927;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --page:#0f0f0e; --surface:#1a1a19; --surface-2:#211f1e; --ink:#f0efec; --ink-2:#c3c2b7; --muted:#8f8c84;
+  --grid:#2c2c2a; --axis:#44433f; --ring:rgba(255,255,255,.08); --shadow:none;
+  --s1:#4a93ea; --s2:#e2672f; --s3:#22b07f; --s4:#d4980a;
+  --seq-lo:#1b2531; --seq-hi:#2367b8; --fc-fill:#1b3b63;
+  --good:#4cc76a; --good-bg:#15301c; --bad:#f07b74; --bad-bg:#3a1a18; --warn-bg:#33290f;
+  --accent:#5a9df0; --accent-bg:#17283d; --chip:#2a2927;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{margin:0;background:var(--page);color:var(--ink);font:14.5px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+code{font:12.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--chip);padding:1px 5px;border-radius:5px}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 16px 64px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Header */
+header{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+h1{font-size:28px;line-height:1.15;margin:0 0 8px;font-weight:700;letter-spacing:-.02em}
+.sub{color:var(--ink-2);margin:0;max-width:760px;font-size:15px}
+.iconbtn{border:1px solid var(--axis);background:var(--surface);border-radius:999px;padding:6px 12px;cursor:pointer;font-size:13px;color:var(--ink-2);white-space:nowrap}
+.iconbtn:hover{background:var(--chip);color:var(--ink)}
+
+/* Sticky time controls */
+.controls{position:sticky;top:0;z-index:10;margin:20px -16px 0;padding:12px 16px 10px;background:color-mix(in srgb,var(--page) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--grid)}
+.ctl-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.stepper{display:flex;align-items:center;gap:4px;background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:4px;box-shadow:var(--shadow)}
+.stepper button{border:0;background:transparent;border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:15px;color:var(--ink-2)}
+.stepper button:hover:not(:disabled){background:var(--chip);color:var(--ink)}
+.stepper button:disabled{opacity:.3;cursor:default}
+.asof{min-width:150px;text-align:center;font-variant-numeric:tabular-nums;line-height:1.1}
+.asof .lbl{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.asof .val{font-size:19px;font-weight:700}
+.play{border:0;background:var(--accent);color:#fff;border-radius:10px;padding:9px 14px;cursor:pointer;font-weight:600;font-size:13px}
+.play:hover{filter:brightness(1.08)}
+.hint{font-size:12px;color:var(--muted);margin-left:auto}
+.timeline{position:relative;margin:12px 0 0;padding-bottom:22px}
+.ticks{display:grid;grid-template-columns:repeat(24,1fr);gap:3px}
+.ticks button{height:10px;border:0;border-radius:3px;background:var(--grid);cursor:pointer;padding:0;position:relative}
+.ticks button:hover{background:var(--axis)}
+.ticks button.past{background:color-mix(in srgb,var(--accent) 45%,var(--grid))}
+.ticks button.cur{background:var(--accent);transform:scaleY(1.6)}
+.ticks button.ms::after{content:"";position:absolute;left:50%;top:-6px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--s2)}
+.yearlbl{position:absolute;bottom:0;font-size:11px;color:var(--muted)}
+.mslegend{position:absolute;bottom:0;right:0;font-size:11px;color:var(--muted);display:flex;align-items:center;gap:5px}
+.mslegend i{width:6px;height:6px;border-radius:50%;background:var(--s2);display:inline-block}
+
+/* Headline */
+.headline{margin:20px 0 0;display:grid;grid-template-columns:1fr;gap:12px}
+.newnote{display:flex;gap:10px;align-items:flex-start;background:var(--warn-bg);border:1px solid color-mix(in srgb,var(--s4) 35%,transparent);border-radius:12px;padding:10px 14px;font-size:13.5px}
+.newnote b{white-space:nowrap}
+.newnote[hidden]{display:none}
+.takeaways{background:var(--surface);border:1px solid var(--ring);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}
+.takeaways h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px;font-weight:600}
+.takeaways ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.takeaways li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.takeaways li .dot{flex:none;width:8px;height:8px;border-radius:50%;margin-top:8px;background:var(--axis)}
+.takeaways li.good .dot{background:var(--good)} .takeaways li.bad .dot{background:var(--bad)} .takeaways li.info .dot{background:var(--accent)}
+.meta{margin-top:12px;font-size:12.5px;color:var(--muted)}
+
+/* KPI tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0 0}
+.tile{background:var(--surface);border:1px solid var(--ring);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tile::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--axis)}
+.tile.good::before{background:var(--good)} .tile.bad::before{background:var(--bad)} .tile.info::before{background:var(--accent)}
+.tile .k{color:var(--ink-2);font-size:12.5px;font-weight:550}
+.tile .v{font-size:26px;font-weight:700;margin-top:4px;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.tile .v.muted{color:var(--muted)}
+.tile .n{color:var(--ink-2);font-size:12.5px;margin-top:2px}
+.tile .def{color:var(--muted);font-size:11.5px;margin-top:8px;border-top:1px solid var(--grid);padding-top:6px}
+
+/* Section nav */
+.nav{display:flex;gap:6px;flex-wrap:wrap;margin:24px 0 4px}
+.nav a{font-size:12.5px;text-decoration:none;color:var(--ink-2);background:var(--surface);border:1px solid var(--ring);border-radius:999px;padding:5px 11px}
+.nav a:hover{color:var(--ink);border-color:var(--axis)}
+.nav a .num{color:var(--accent);font-weight:700;margin-right:5px}
+
+/* Cards */
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:16px;padding:20px;margin:14px 0;box-shadow:var(--shadow)}
+.card-h{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}
+.card-h .num{flex:none;width:26px;height:26px;border-radius:8px;background:var(--accent-bg);color:var(--accent);font-weight:700;font-size:13px;display:grid;place-items:center;margin-top:1px}
+.card h2{font-size:17px;margin:0;font-weight:650;letter-spacing:-.01em}
+.card .q{font-size:12.5px;color:var(--muted);margin:1px 0 0}
+.card .cap{color:var(--ink-2);margin:0 0 14px;font-size:13.5px;max-width:860px}
+.verdict{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin:0 0 12px;background:var(--chip);color:var(--ink-2)}
+.verdict.good{background:var(--good-bg);color:var(--good)} .verdict.bad{background:var(--bad-bg);color:var(--bad)} .verdict.info{background:var(--accent-bg);color:var(--accent)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--ink-2);margin:0 0 12px;align-items:center}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:12px;border-radius:3px;display:inline-block;flex:none}
+.grad{width:90px;height:10px;border-radius:3px;display:inline-block}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid2>.card{margin:0}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+svg text{fill:var(--ink-2);font-size:11px;font-family:inherit}
+.empty{color:var(--ink-2);background:var(--surface-2);border:1px dashed var(--axis);border-radius:10px;padding:14px 16px;font-size:13.5px}
+.note{font-size:12.5px;color:var(--ink-2)}
+.neg{color:var(--bad)} .pos{color:var(--good)}
+
+/* Retention triangle */
+.tri td,.tri th{width:34px;min-width:34px;height:24px;text-align:center;font-size:11px;padding:0}
+.tri th{color:var(--muted);font-weight:500}
+.tri th.row{position:sticky;left:0;background:var(--surface);width:auto;min-width:68px;text-align:right;padding-right:10px;white-space:nowrap;z-index:1}
+.tri tr:first-child th{font-size:10.5px}
+.tri td.o{color:var(--ink);border:1px solid var(--surface);border-radius:3px}
+.tri td.f{color:var(--ink-2);font-style:italic;border:1px dashed var(--axis);background:var(--surface-2)}
+.tri td.f.edge{border-left:2px solid var(--ink-2)}
+.tri td:hover{outline:2px solid var(--ink);outline-offset:-2px}
+.axisnote{font-size:11.5px;color:var(--muted);margin:6px 0 0 78px}
+
+/* Mix */
+.mixrow{display:flex;align-items:center;gap:8px;margin:3px 0;font-size:12px}
+.mixrow .lab{width:56px;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
+.mixbar{flex:1;display:flex;gap:1px;height:18px;border-radius:4px;overflow:hidden}
+.mixbar div{height:100%;min-width:2px;font-size:10px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;overflow:hidden}
+.mixrow .tot{width:46px;color:var(--ink-2);font-variant-numeric:tabular-nums;flex:none;text-align:right}
+
+/* Direction */
+.cmp{display:grid;gap:14px}
+.cmp-row .lab{display:flex;justify-content:space-between;gap:8px;font-size:13px;margin-bottom:5px}
+.cmp-row .lab span:first-child{font-weight:550}
+.pill{font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;white-space:nowrap}
+.pill.pos{background:var(--good-bg)} .pill.neg{background:var(--bad-bg)}
+.bars{display:grid;grid-template-columns:84px 1fr 74px;gap:3px 8px;align-items:center;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bars .track{height:10px;background:var(--chip);border-radius:3px;position:relative;overflow:hidden}
+.bars .fill{position:absolute;top:0;bottom:0;border-radius:3px}
+.bars .zero{position:absolute;top:-2px;bottom:-2px;width:1px;background:var(--ink-2)}
+.bars .val{text-align:right;color:var(--ink);font-weight:550}
+
+/* Data tables */
+.data{width:100%;font-size:13px}
+.data th{color:var(--ink-2);font-weight:550;text-align:right;padding:8px 10px;border-bottom:1px solid var(--axis);white-space:nowrap;font-size:12px}
+.data td{text-align:right;padding:7px 10px;border-bottom:1px solid var(--grid);white-space:nowrap}
+.data tr:hover td{background:var(--surface-2)}
+.data th:first-child,.data td:first-child{text-align:left}
+.tag{font-size:10.5px;padding:1px 7px;border-radius:999px;border:1px solid var(--axis);color:var(--ink-2);margin-left:5px}
+.tag.obs{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+
+details.more{margin-top:14px;border-top:1px solid var(--grid);padding-top:10px}
+details.more>summary{cursor:pointer;color:var(--accent);font-size:13px;font-weight:550;list-style:none}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::before{content:"▸ ";display:inline-block;transition:transform .15s}
+details.more[open]>summary::before{transform:rotate(90deg)}
+details.more[open]>summary{margin-bottom:10px}
+
+/* Glossary */
+.gloss{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 24px;margin:0}
+.gloss dt{font-weight:650;font-size:13px}
+.gloss dd{margin:2px 0 0;color:var(--ink-2);font-size:12.5px}
+
+.tip{position:fixed;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--axis);border-radius:10px;padding:8px 11px;font-size:12px;box-shadow:0 8px 24px rgba(0,0,0,.16);display:none;z-index:20;max-width:280px;line-height:1.45}
+.tip b{font-size:13.5px;display:block;margin-bottom:2px}
+.tip div{color:var(--ink-2)}
+footer{margin-top:28px;font-size:12px;color:var(--muted);text-align:center}
+@media (max-width:640px){h1{font-size:23px}.hint{display:none}.tile .v{font-size:22px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <p class="eyebrow">Studio North · customer economics replay</p>
+      <h1>What could we have known, month by month?</h1>
+      <p class="sub">Move through time from Jan 2024 to Dec 2025. Each month shows only the data that existed by the end of that month, so you can see when each conclusion in the report first became visible.</p>
+    </div>
+    <button class="iconbtn" id="theme" aria-label="Toggle light or dark theme">◐ Theme</button>
+  </header>
+
+  <div class="controls" role="group" aria-label="As-of month">
+    <div class="ctl-row">
+      <div class="stepper">
+        <button id="first" aria-label="First month" title="First month (Home)">⏮</button>
+        <button id="prev" aria-label="Previous month" title="Previous month (←)">◀</button>
+        <div class="asof" aria-live="polite"><span class="lbl">Data through</span><span class="val" id="asof"></span></div>
+        <button id="next" aria-label="Next month" title="Next month (→)">▶</button>
+        <button id="last" aria-label="Last month" title="Last month (End)">⏭</button>
+      </div>
+      <button class="play" id="play">▶ Play</button>
+      <span class="hint">Use ← → to step · click the timeline to jump</span>
+    </div>
+    <div class="timeline">
+      <div class="ticks" id="ticks" role="group" aria-label="Jump to month"></div>
+      <span class="yearlbl" style="left:0">2024</span>
+      <span class="yearlbl" style="left:50%">2025</span>
+      <span class="mslegend"><i></i>milestone</span>
+    </div>
+  </div>
+
+  <section class="headline" aria-label="Summary for this month">
+    <div class="newnote" id="newnote" hidden></div>
+    <div class="takeaways">
+      <h2>What we know at this point</h2>
+      <ul id="takeaways"></ul>
+      <div class="meta" id="status"></div>
+    </div>
+  </section>
+
+  <div class="tiles" id="tiles"></div>
+
+  <nav class="nav" aria-label="Sections">
+    <a href="#s-ret"><span class="num">1</span>Retention</a>
+    <a href="#s-mix"><span class="num">2</span>Customer mix</a>
+    <a href="#s-dir"><span class="num">3</span>Newer vs. older</a>
+    <a href="#s-ltv"><span class="num">4</span>LTV &amp; payback</a>
+    <a href="#s-dec"><span class="num">5</span>Channel decision</a>
+    <a href="#s-method"><span class="num">i</span>Method &amp; checks</a>
+  </nav>
+
+  <section class="card" id="s-ret">
+    <div class="card-h"><span class="num">1</span><div><h2>Retention triangle</h2><p class="q">Are customers staying?</p></div></div>
+    <p class="cap">Each row is a group of customers who joined in the same month (a <b>cohort</b>). Each column is how many months since they joined (0 = first paid month). Cells show the % of the cohort still paying. Darker means more customers retained.</p>
+    <div class="legend">
+      <span><i class="grad" id="gradsw"></i>Observed, 0% → 100%</span>
+      <span><i class="sw" style="border:1px dashed var(--axis);background:var(--surface-2)"></i><i>Forecast</i> (model refit this month, 12-month horizon)</span>
+      <span style="color:var(--muted)">Blank = not yet known</span>
+    </div>
+    <div class="scroll"><table class="tri" id="tri"></table></div>
+    <p class="axisnote">Months since joining →</p>
+  </section>
+
+  <div class="grid2">
+    <section class="card" id="s-mix">
+      <div class="card-h"><span class="num">2</span><div><h2>Who joined each month</h2><p class="q">Is the customer mix changing?</p></div></div>
+      <p class="cap">Share of each cohort by acquisition channel and the need customers said they had when they signed up.</p>
+      <div class="legend" id="mixlegend"></div>
+      <div id="mix"></div>
+    </section>
+    <section class="card" id="s-dir">
+      <div class="card-h"><span class="num">3</span><div><h2>Are newer cohorts better?</h2><p class="q">Same age, earlier vs. later joiners</p></div></div>
+      <p class="cap">The report's headline comparison: customers who joined Jan–Jun 2024 vs. Jan–Jun 2025, each measured six months after joining (age 5) and weighted by cohort size. Until the 2025 window is complete, the latest six cohorts that have reached age 5 are used instead.</p>
+      <div id="direction"></div>
+    </section>
+  </div>
+
+  <section class="card" id="s-ltv">
+    <div class="card-h"><span class="num">4</span><div><h2>Does each cohort earn back what it cost?</h2><p class="q">Contribution LTV vs. CAC, by cohort</p></div></div>
+    <p class="cap">The bar shows the value of a cohort's average customer over 12 months. The black tick is what it cost to acquire them (CAC). A bar that reaches past the tick means the cohort earns more than it cost.</p>
+    <div class="legend">
+      <span><i class="sw" style="background:var(--s1)"></i>Value already earned</span>
+      <span><i class="sw" style="background:var(--fc-fill);border:1px dashed var(--s1)"></i>Forecast remainder (thin line = 90% range)</span>
+      <span><i class="sw" style="background:var(--ink);width:3px;height:14px"></i>CAC</span>
+    </div>
+    <div id="ltvchart"></div>
+    <details class="more"><summary>Show as table</summary><div class="scroll"><table class="data" id="econ"></table></div></details>
+  </section>
+
+  <section class="card" id="s-dec">
+    <div class="card-h"><span class="num">5</span><div><h2>Where should the next marketing dollar go?</h2><p class="q">Contribution LTV less iCAC, by channel and need</p></div></div>
+    <p class="cap">The July 2025 holdout tests measured <b>iCAC</b>, the cost of each <i>extra</i> customer a channel brings in. The model estimates what those July 2025 customers are worth. Value minus iCAC is the net gain per extra customer: above zero pays off, below zero loses money. This appears once the holdout window closes at the end of July 2025.</p>
+    <div id="decision"></div>
+  </section>
+
+  <section class="card" id="s-method">
+    <div class="card-h"><span class="num">i</span><div><h2>Definitions, method and checks</h2><p class="q">How to read this and how it was built</p></div></div>
+    <dl class="gloss">
+      <div><dt>Cohort</dt><dd>Customers who made their first payment in the same calendar month.</dd></div>
+      <div><dt>CAC</dt><dd>Tracked acquisition spending ÷ customers acquired (blended across channels).</dd></div>
+      <div><dt>Contribution LTV</dt><dd>12 monthly receipts of contribution per acquired customer, discounted 1%/month, before CAC.</dd></div>
+      <div><dt>Payback month</dt><dd>First receipt month where cumulative contribution covers acquisition spending (undiscounted).</dd></div>
+      <div><dt>iCAC</dt><dd>Incremental CAC from the July 2025 holdouts: spend per additional customer the channel caused.</dd></div>
+      <div><dt>Forecast share</dt><dd>Fraction of a cohort's 12-month value that is still model forecast rather than observed.</dd></div>
+    </dl>
+    <details class="more"><summary>Check against the PDF</summary><div id="repro" class="note"></div></details>
+    <details class="more"><summary>How this replay was built</summary>
+      <div class="note">
+        <p>Replay of run <code>instructor-batch-2026-11-05-run2</code>. Observed results are filtered from the run's saved person-month export. Forecasts come from refitting the report's model on each month's data alone. The PDF is the unchanged baseline.</p>
+        <ul>
+          <li><b>Observed:</b> the run's saved <code>customer_month.csv</code> filtered to <code>calendar_month ≤ as-of</code>, then re-aggregated with the run's own <code>cohort_age_summary</code>, <code>cohort_totals</code> and <code>cohort_cash_economics</code> SQL (verbatim from <code>sql/01_views.sql</code>). Acquisition spending is the saved month-of-acquisition spend, filtered by cohort month. Payback and observed-month counts are recomputed on the filtered data so nothing later leaks back.</li>
+          <li><b>Forecast:</b> the run's <code>cohort_lab/model.py</code> (same code hash, seed 20261116, 3,000 steps, 4×1,000 NUTS draws) refit for every as-of month on that month's cohort cells only, then valued with the same loop <code>fit_and_forecast()</code> uses. A forecast is released only if the report's own gate passes (R-hat ≤ 1.01, ESS ≥ 400, no divergences). The model's minimum-history rule (≥12 renewal and revenue cells) leaves early months blank.</li>
+          <li><b>Not refit:</b> the backtests and benchmark in the PDF appendix (validation, not forecasts). Fixed design constants (cohort-trend centring, 12-receipt horizon, 1% discount) are model settings, not fitted parameters.</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+  <footer>Hover or focus any cell, bar or segment for exact numbers. Dashboard by Julia Montgomery, built with Claude. Class data and model: <a href="https://github.com/longxiutian/customer-economics-lab">customer-economics-lab</a> by Longxiu Tian.</footer>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const SEG_KEY = ["search/save_time","search/build_skill","partner/save_time","partner/build_skill"];
+const SEG_LABEL = ["Search · save time","Search · build skill","Partner · save time","Partner · build skill"];
+const SEG_VAR = ["--s1","--s2","--s3","--s4"];
+const $ = id => document.getElementById(id);
+const el = (tag, attrs={}, text) => { const e=document.createElement(tag); for (const [k,v] of Object.entries(attrs)) { if (k==="style") e.style.cssText=v; else if (k==="class") e.className=v; else e.setAttribute(k,v); } if (text!==undefined) e.textContent=text; return e; };
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const money = (x,d=0) => x==null||!isFinite(x) ? "—" : (x<0?"−$":"$")+Math.abs(x).toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d});
+const smoney = (x,d=2) => x==null||!isFinite(x) ? "—" : (x>=0?"+":"")+money(x,d);
+const pct = x => x==null ? "—" : Math.round(x*100)+"%";
+const monthName = s => { const [y,m]=s.split("-"); return new Date(+y,+m-1,1).toLocaleString("en-US",{month:"short",year:"numeric"}); };
+const monthLong = s => { const [y,m]=s.split("-"); return new Date(+y,+m-1,1).toLocaleString("en-US",{month:"long",year:"numeric"}); };
+const winLabel = w => { const [a,b]=w; const ma=monthName(a).split(" "), mb=monthName(b).split(" "); return ma[1]===mb[1] ? `${ma[0]}–${mb[0]} ${mb[1]}` : `${monthName(a)}–${monthName(b)}`; };
+const segIdx = r => SEG_KEY.indexOf(r.channel+"/"+r.need);
+const rankDecision = D => [...D].sort((a,b)=>(b.ltv-b.icac)-(a.ltv-a.icac));
+const decisionReady = M => M.decision && M.decision.every(r=>r.ltv!=null);
+
+/* Tooltip */
+const tip = $("tip");
+function showTip(ev, lines){ tip.replaceChildren(); lines.forEach((l,i)=>tip.appendChild(el(i===0?"b":"div",{},l))); tip.style.display="block"; const x=Math.min(ev.clientX+14, innerWidth-tip.offsetWidth-8); let y=ev.clientY+16; if (y+tip.offsetHeight>innerHeight-8) y=ev.clientY-tip.offsetHeight-12; tip.style.left=Math.max(8,x)+"px"; tip.style.top=y+"px"; }
+function hideTip(){ tip.style.display="none"; }
+function hover(node, lines){ node.setAttribute("tabindex","0"); node.addEventListener("pointermove",e=>showTip(e,lines())); node.addEventListener("pointerleave",hideTip); node.addEventListener("focus",()=>{const r=node.getBoundingClientRect(); showTip({clientX:r.left,clientY:r.bottom},lines());}); node.addEventListener("blur",hideTip); }
+
+function mixColor(t){ const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)); const A=p(css("--seq-lo")),B=p(css("--seq-hi")); return `rgb(${A.map((v,i)=>Math.round(v+(B[i]-v)*t)).join(",")})`; }
+
+/* Milestones, derived from the data */
+const MS = {};
+(() => {
+  const first = f => { const m=DATA.months.find(f); return m?m.asof:null; };
+  const add = (k, text) => { if (k) MS[k] = (MS[k]?MS[k]+" ":"")+text; };
+  add(first(m=>m.model.status==="fitted"), "First month with enough history for the model to forecast. Forecast cells and LTV bars now appear.");
+  add(first(m=>m.direction), "The Jan–Jun 2024 cohorts have all reached age 5, so the newer-vs-older comparison can start.");
+  add(first(m=>m.direction&&m.direction.later), "Six later cohorts have reached age 5. A first (interim) newer-vs-older verdict is available.");
+  add(first(m=>m.decision), "The July 2025 holdout tests have closed, so the channel decision can now be made.");
+  add(first(m=>m.direction&&m.direction.report_window), "The Jan–Jun 2025 window is complete. Section 3 now matches the PDF's exact comparison.");
+})();
+
+let idx = 0, timer = null;
+
+function buildTicks(){
+  const T=$("ticks");
+  DATA.months.forEach((m,i)=>{ const b=el("button",{"aria-label":monthLong(m.asof)+(MS[m.asof]?" (milestone)":""),class:MS[m.asof]?"ms":""}); b.onclick=()=>{ idx=i; render(); }; hover(b,()=>[monthLong(m.asof), ...(MS[m.asof]?[MS[m.asof]]:[])]); b.removeAttribute("tabindex"); T.append(b); });
+}
+
+function render(){
+  const M = DATA.months[idx];
+  $("asof").textContent = monthName(M.asof);
+  [...$("ticks").children].forEach((b,i)=>{ b.classList.toggle("cur",i===idx); b.classList.toggle("past",i<idx); });
+  $("prev").disabled = $("first").disabled = idx===0;
+  $("next").disabled = $("last").disabled = idx===DATA.months.length-1;
+  try { history.replaceState(null,"","#"+M.asof); } catch(e){}
+  renderNew(M); renderTakeaways(M); renderStatus(M); renderTiles(M); renderTriangle(M); renderMix(M); renderDirection(M); renderLtv(M); renderDecision(M); renderRepro(M);
+}
+
+function renderNew(M){
+  const n=$("newnote"); n.replaceChildren();
+  if (MS[M.asof]){ n.hidden=false; n.append(el("b",{},"New this month:"), el("span",{},MS[M.asof])); } else n.hidden=true;
+}
+
+function renderTakeaways(M){
+  const U=$("takeaways"); U.replaceChildren();
+  const add=(cls,text)=>{ const li=el("li",{class:cls}); li.append(el("span",{class:"dot"}), el("span",{},text)); U.append(li); };
+  const n=M.cohorts.length, cust=M.cohorts.reduce((a,c)=>a+c.n,0);
+  if (M.model.status!=="fitted") add("", `${n} cohort${n>1?"s":""} and ${cust.toLocaleString()} customers so far. That is too little history to forecast, so only observed numbers are shown.`);
+  const d=M.direction;
+  if (d && d.later){
+    const g=d.later.cash_after_cac_6m-d.early.cash_after_cac_6m;
+    add(g>0?"good":"bad", `Customers who joined ${winLabel(d.later.cohorts)} have ${money(Math.abs(g),2)} ${g>0?"more":"less"} cash per customer after six months, net of CAC, than the Jan–Jun 2024 joiners (${money(d.later.cash_after_cac_6m,2)} vs ${money(d.early.cash_after_cac_6m,2)})${d.report_window?".":". This is an interim view, not season-matched."}`);
+  } else if (d) add("", `The Jan–Jun 2024 baseline is measured (${money(d.early.cash_after_cac_6m,2)} cash after CAC at six months). Not enough later cohorts have reached age 5 to compare against yet.`);
+  else add("", "It is too early to compare newer and older customers: no Jan–Jun 2024 cohort set has six months of history yet.");
+  const withL=M.cohorts.filter(c=>c.ltv);
+  if (withL.length){ const c=withL[withL.length-1], r=c.ltv.ltv_to_cac_mean; add(r>=1?"good":"bad", `The newest cohort (${c.cohort}) is expected to return ${r.toFixed(2)}× its acquisition cost over 12 months. ${pct(c.ltv.forecast_share)} of that is still forecast.`); }
+  if (decisionReady(M)){ const s=rankDecision(M.decision), t=s[0], v=t.ltv-t.icac, losers=s.filter(r=>r.ltv-r.icac<0).map(r=>SEG_LABEL[segIdx(r)]);
+    add(v>0?"info":"bad", `Best place for the next dollar: ${SEG_LABEL[segIdx(t)]}, at ${smoney(v,2)} net per extra customer.${losers.length?` Losing money: ${losers.join(", ")}.`:""}`); }
+  else if (M.decision) add("", "Holdout results are in, but this month's forecast did not pass its checks, so the channel ranking is blank.");
+  else add("", "Channel ranking is not available until the July 2025 holdout tests close.");
+}
+
+function renderStatus(M){
+  const s=$("status"); s.replaceChildren(); const m=M.model, n=M.cohorts.length;
+  let t=`Records through end of ${monthLong(M.asof)} · ${n} cohort${n>1?"s":""} · ${M.cohorts.reduce((a,c)=>a+c.n,0).toLocaleString()} acquired customers · `;
+  if (m.status==="fitted"){ const d=m.diagnostic; t+=`Model refit on ${d.n_retention_cells} renewal and ${d.n_revenue_cells} revenue cells (max R-hat ${d.max_r_hat.toFixed(3)}, min ESS ${Math.round(d.min_ess).toLocaleString()}, ${d.divergences} divergences).`; }
+  else if (m.status==="too_short") t+="No forecast: the model needs at least 12 observed renewal cells (4 channel–need cells per cohort-age); "+(n===1?"January 2024 has no renewals yet.":"only "+(4*(n-1))+" exist so far.");
+  else if (m.status==="diagnostics_failed") t+="No forecast: the refit did not pass the report's release gate ("+m.reason+").";
+  s.textContent=t;
+}
+
+function tile(k,v,n,def,cls){ const t=el("div",{class:"tile"+(cls?" "+cls:"")}); t.append(el("div",{class:"k"},k), el("div",{class:"v"+(v==="—"?" muted":"")},v)); if(n) t.append(el("div",{class:"n"},n)); if(def) t.append(el("div",{class:"def"},def)); return t; }
+function renderTiles(M){
+  const T=$("tiles"); T.replaceChildren();
+  const last=M.cohorts[M.cohorts.length-1];
+  T.append(tile("Cost to acquire, newest cohort", money(last.cac,2), `${last.cohort} · ${last.n} customers · ${money(last.spend)} spend`, "CAC: spend ÷ customers acquired", "info"));
+  const mature=M.cohorts.filter(c=>c.ret.length>=6);
+  if (mature.length){ const c=mature[mature.length-1]; const v=c.cash_pc[5]; T.append(tile("Cash after CAC at 6 months", money(v,2), `newest cohort with 6 months of data (${c.cohort})`, "Observed. Positive = already paid back", v<0?"bad":"good")); }
+  else T.append(tile("Cash after CAC at 6 months","—","no cohort has 6 months of data yet","Observed. Positive = already paid back"));
+  const withL=M.cohorts.filter(c=>c.ltv);
+  if (withL.length){ const c=withL[withL.length-1]; T.append(tile("Return on CAC, newest cohort", c.ltv.ltv_to_cac_mean.toFixed(2)+"×", `${c.cohort} · ${pct(c.ltv.forecast_share)} of value is forecast`, "LTV ÷ CAC. Above 1× = profitable", c.ltv.ltv_to_cac_mean>=1?"good":"bad")); }
+  else T.append(tile("Return on CAC, newest cohort","—","forecast not available this month","LTV ÷ CAC. Above 1× = profitable"));
+  if (decisionReady(M)){ const r=rankDecision(M.decision)[0]; T.append(tile("Best channel × need", SEG_LABEL[segIdx(r)], `${smoney(r.ltv-r.icac,2)} net per extra customer`, "Contribution LTV less iCAC", "info")); }
+  else T.append(tile("Best channel × need","—", M.asof<"2025-07"?"holdout tests run in July 2025":"no forecast this month","Contribution LTV less iCAC"));
+}
+
+function renderTriangle(M){
+  const t=$("tri"); t.replaceChildren();
+  $("gradsw").style.background=`linear-gradient(90deg,${mixColor(0)},${mixColor(1)})`;
+  const maxAge = Math.max(1, ...M.cohorts.map(c=>Math.min(c.ret.length+c.ret_fc.length,24)));
+  const hd=el("tr"); hd.append(el("th",{class:"row"},"Cohort")); for(let a=0;a<maxAge;a++) hd.append(el("th",{},String(a))); t.append(hd);
+  for (const c of M.cohorts){
+    const tr=el("tr"); tr.append(el("th",{class:"row"},monthName(c.cohort)));
+    for(let a=0;a<maxAge;a++){
+      let td;
+      if (a<c.ret.length){ const v=c.ret[a]; td=el("td",{class:"o",style:`background:${mixColor(v)};${v>0.72?"color:#fff":""}`},String(Math.round(v*100)));
+        hover(td,()=>[`${Math.round(v*1000)/10}% still paying`,`${monthName(c.cohort)} cohort, ${a} month${a===1?"":"s"} after joining (observed)`,`${c.ret_n[a]} of ${c.n} original customers`]); }
+      else if (a-c.ret.length < c.ret_fc.length){ const v=c.ret_fc[a-c.ret.length]; td=el("td",{class:"f"+(a===c.ret.length?" edge":"")},String(Math.round(v*100)));
+        hover(td,()=>[`${Math.round(v*1000)/10}% expected`,`${monthName(c.cohort)} cohort, ${a} months after joining (forecast)`,`Posterior mean from the refit as of ${monthName(M.asof)}`]); }
+      else td=el("td",{});
+      tr.append(td);
+    }
+    t.append(tr);
+  }
+}
+
+function renderMix(M){
+  const L=$("mixlegend"); L.replaceChildren();
+  SEG_LABEL.forEach((s,i)=>{ const sp=el("span"); sp.append(el("i",{class:"sw",style:`background:var(${SEG_VAR[i]})`}), s); L.append(sp); });
+  const box=$("mix"); box.replaceChildren();
+  for (const c of M.cohorts){
+    const row=el("div",{class:"mixrow"}); row.append(el("span",{class:"lab"},c.cohort));
+    const bar=el("div",{class:"mixbar"});
+    c.mix.forEach((v,i)=>{ if(!v) return; const p=Math.round(v/c.n*100); const seg=el("div",{style:`flex:${v};background:var(${SEG_VAR[i]})`}, p>=14?p+"%":""); hover(seg,()=>[`${p}% · ${v} customers`,SEG_LABEL[i],`${monthName(c.cohort)} cohort`]); bar.append(seg); });
+    row.append(bar, el("span",{class:"tot"},c.n.toLocaleString()));
+    box.append(row);
+  }
+  box.append(el("p",{class:"note",style:"margin:8px 0 0;text-align:right"},"Right column = customers acquired"));
+}
+
+function renderDirection(M){
+  const b=$("direction"); b.replaceChildren();
+  const d=M.direction;
+  if (!d){ b.append(el("div",{class:"empty"},"Not measurable yet. The June 2024 cohort reaches age 5 (its sixth month) in November 2024.")); return; }
+  const L=d.later;
+  if (!L) b.append(el("div",{class:"empty",style:"margin-bottom:14px"},"Jan–Jun 2024 is measured, but six later cohorts (from July 2024) have not yet reached age 5. The first later window completes in May 2025."));
+  else { const g=L.cash_after_cac_6m-d.early.cash_after_cac_6m; b.append(el("span",{class:"verdict "+(g>0?"good":"bad")}, (g>0?"▲ Newer cohorts are better":"▼ Newer cohorts are worse")+(d.report_window?"":" (interim)"))); }
+  const rows=[["Cost to acquire (CAC)","blended_cac",x=>money(x,2),-1],["Still paying at month 6","retained_share",pct,1],["Contribution per customer, 6 mo.","contribution_6m",x=>money(x,2),1],["Cash after CAC, 6 mo.","cash_after_cac_6m",x=>money(x,2),1]];
+  const wrap=el("div",{class:"cmp"});
+  const eLab=winLabel(d.early.cohorts), lLab=L?winLabel(L.cohorts):"later";
+  for (const [lab,k,f,dir] of rows){
+    const e=d.early[k], l=L?L[k]:null;
+    const r=el("div",{class:"cmp-row"}); const h=el("div",{class:"lab"}); h.append(el("span",{},lab));
+    if (L){ const ch=l-e, good=ch*dir>0; const s=k==="retained_share"?(ch>=0?"+":"−")+Math.abs(Math.round(ch*1000)/10)+" pts":(ch>=0?"+":"−")+money(Math.abs(ch),2); h.append(el("span",{class:"pill "+(good?"pos":"neg")},(good?"▲ ":"▼ ")+s)); }
+    r.append(h);
+    const vals=[e, l].filter(v=>v!=null); const lo=Math.min(0,...vals);
+    const span=Math.max(...vals)-lo || 1; const X=v=>(v-lo)/span*100;
+    const bars=el("div",{class:"bars"});
+    [[eLab,e,"var(--axis)"],[lLab,l,"var(--accent)"]].forEach(([nm,v,col])=>{
+      bars.append(el("span",{},nm)); const tr=el("div",{class:"track"});
+      if (v!=null){ const a=X(Math.min(0,v)), w=Math.abs(X(v)-X(0)); tr.append(el("div",{class:"fill",style:`left:${a}%;width:${Math.max(w,0.8)}%;background:${v<0?"var(--bad)":col}`})); if(lo<0) tr.append(el("div",{class:"zero",style:`left:${X(0)}%`})); }
+      bars.append(tr, el("span",{class:"val"},v==null?"—":f(v)));
+    });
+    r.append(bars); wrap.append(r);
+  }
+  b.append(wrap);
+  if (L) b.append(el("p",{class:"note",style:"margin:14px 0 0"}, d.report_window ? "This is exactly the PDF's comparison window (Jan–Jun 2025)." : "Interim view: the PDF's later window (Jan–Jun 2025) is not complete until November 2025, so this uses the latest six cohorts with age 5 observed. These are not season-matched to Jan–Jun 2024."));
+}
+
+function renderLtv(M){
+  const box=$("ltvchart"); box.replaceChildren();
+  const rows=M.cohorts; const W=Math.max(320, Math.min(box.clientWidth||900, 1140)); const rowH=22, top=24, left=72, right=16;
+  const H=top+rows.length*rowH+8;
+  const maxV=Math.max(300, ...rows.map(c=>Math.max(c.cac, c.ltv? (c.ltv.ltv_before_cac_p95||0):0)));
+  const x=v=>left+(W-left-right)*v/maxV;
+  const NS="http://www.w3.org/2000/svg"; const s=document.createElementNS(NS,"svg"); s.setAttribute("width",W); s.setAttribute("height",H); s.setAttribute("role","img"); s.setAttribute("aria-label","Contribution LTV and CAC by cohort");
+  const mk=(t,a)=>{const n=document.createElementNS(NS,t); for(const[k,v] of Object.entries(a)) n.setAttribute(k,v); return n;};
+  const step = maxV>600?200:100;
+  for (let v=0; v<=maxV; v+=step){ s.append(mk("line",{x1:x(v),x2:x(v),y1:top-4,y2:H-6,stroke:css("--grid"),"stroke-width":1})); const tx=mk("text",{x:x(v),y:12,"text-anchor":"middle"}); tx.textContent="$"+v; s.append(tx); }
+  rows.forEach((c,i)=>{
+    const y=top+i*rowH+rowH/2; const lab=mk("text",{x:left-10,y:y+4,"text-anchor":"end"}); lab.textContent=monthName(c.cohort); s.append(lab);
+    const g=mk("g",{});
+    if (i%2===0) s.append(mk("rect",{x:left,y:y-rowH/2,width:W-left-right,height:rowH,fill:css("--surface-2")}));
+    if (c.ltv){ const obs=c.ltv.observed_discounted_contribution_per_customer, tot=c.ltv.ltv_before_cac_mean;
+      g.append(mk("rect",{x:x(0),y:y-6,width:Math.max(0,x(obs)-x(0)),height:12,rx:3,fill:css("--s1")}));
+      if (tot-obs>0.005){ g.append(mk("rect",{x:x(obs)+1,y:y-6,width:Math.max(0,x(tot)-x(obs)-1),height:12,rx:3,fill:css("--fc-fill"),stroke:css("--s1"),"stroke-dasharray":"3 2"}));
+        g.append(mk("line",{x1:x(c.ltv.ltv_before_cac_p05),x2:x(c.ltv.ltv_before_cac_p95),y1:y,y2:y,stroke:css("--ink-2"),"stroke-width":1.5})); }
+    } else { const tx=mk("text",{x:x(0)+6,y:y+4,"font-style":"italic"}); tx.textContent="Too early to forecast LTV"; g.append(tx); }
+    g.append(mk("rect",{x:x(c.cac)-1.5,y:y-8,width:3,height:16,rx:1,fill:css("--ink")}));
+    g.append(mk("rect",{x:0,y:y-rowH/2,width:W,height:rowH,fill:"transparent"}));
+    hover(g,()=>{ const L=[c.ltv?`${money(c.ltv.ltv_before_cac_mean,2)} contribution LTV`:"LTV not available", `${monthName(c.cohort)} cohort · ${c.n} customers · CAC ${money(c.cac,2)}`];
+      if (c.ltv){ L.push(`Earned so far ${money(c.ltv.observed_discounted_contribution_per_customer,2)} (${c.ltv.observed_months} months) · ${pct(c.ltv.forecast_share)} forecast`); if(c.ltv.forecast_share>0.005) L.push(`90% range: ${money(c.ltv.ltv_before_cac_p05,0)}–${money(c.ltv.ltv_before_cac_p95,0)}`); L.push(c.ltv.payback_month?`Pays back in month ${c.ltv.payback_month} (${c.ltv.payback_status})`:"Does not pay back within 12 months"); }
+      L.push(`Cash after CAC to date: ${money(c.cash_pc[c.cash_pc.length-1],2)} (observed)`); return L; });
+    s.append(g);
+  });
+  box.append(s);
+  const t=$("econ"); t.replaceChildren();
+  const h=el("tr"); ["Cohort","Customers","CAC","Months observed","Cash after CAC to date","Contribution LTV (12)","90% range","LTV / CAC","Payback month","Forecast share"].forEach(x=>h.append(el("th",{},x))); t.append(h);
+  for (const c of rows){
+    const r=el("tr"); const cp=c.cash_pc[c.cash_pc.length-1];
+    r.append(el("td",{},monthName(c.cohort)), el("td",{},c.n), el("td",{},money(c.cac,2)), el("td",{},String(c.ret.length)), el("td",{class:cp<0?"neg":"pos"},money(cp,2)));
+    if (c.ltv){ const fc=c.ltv.forecast_share>0.005;
+      r.append(el("td",{},money(c.ltv.ltv_before_cac_mean,2)), el("td",{},fc?`${money(c.ltv.ltv_before_cac_p05,0)}–${money(c.ltv.ltv_before_cac_p95,0)}`:"observed"), el("td",{class:c.ltv.ltv_to_cac_mean>=1?"pos":"neg"},c.ltv.ltv_to_cac_mean.toFixed(2)+"×"));
+      const p=el("td",{}); p.append(c.ltv.payback_month?String(c.ltv.payback_month):"—"); p.append(el("span",{class:"tag"+(c.ltv.payback_status==="observed"?" obs":"")}, c.ltv.payback_status==="observed"?"observed":c.ltv.payback_status==="forecast"?"forecast":"not in 12")); r.append(p);
+      r.append(el("td",{},pct(c.ltv.forecast_share)));
+    } else { const p=el("td",{}); p.append(c.obs_payback?String(c.obs_payback):"—"); if(c.obs_payback) p.append(el("span",{class:"tag obs"},"observed")); r.append(el("td",{},"—"),el("td",{},"—"),el("td",{},"—"),p,el("td",{},"—")); }
+    t.append(r);
+  }
+}
+
+function renderDecision(M){
+  const b=$("decision"); b.replaceChildren();
+  if (!M.decision){ b.append(el("div",{class:"empty"},"Holdout pilots run 1–31 July 2025. Results are not known until the end of July 2025. Step forward to July 2025 or later to see the decision.")); return; }
+  if (M.decision.some(r=>r.ltv==null)){ b.append(el("div",{class:"empty"},"Holdouts are known, but no forecast passed this month, so contribution LTV for the July 2025 cohort is blank.")); return; }
+  const sorted=rankDecision(M.decision); const top=sorted[0]; const robust=top.ltv_p05-top.icac>0;
+  b.append(el("span",{class:"verdict info"},`Winner: ${SEG_LABEL[segIdx(top)]}`));
+  // Diverging bar chart of LTV less iCAC with 90% whiskers.
+  const W=Math.max(320, Math.min(b.clientWidth||900, 1140)); const narrow=W<560, left=narrow?118:150, right=narrow?52:70, rowH=34, top0=22; const H=top0+sorted.length*rowH+6;
+  const vals=sorted.flatMap(r=>[r.ltv_p05-r.icac, r.ltv_p95-r.icac]); const lim=Math.ceil(Math.max(...vals.map(Math.abs))/50)*50||50;
+  const x=v=>left+(W-left-right)*(v+lim)/(2*lim);
+  const NS="http://www.w3.org/2000/svg"; const s=document.createElementNS(NS,"svg"); s.setAttribute("width",W); s.setAttribute("height",H); s.setAttribute("role","img"); s.setAttribute("aria-label","Contribution LTV less iCAC by channel and need");
+  const mk=(t,a)=>{const n=document.createElementNS(NS,t); for(const[k,v] of Object.entries(a)) n.setAttribute(k,v); return n;};
+  for (let v=-lim; v<=lim; v+=lim/2){ s.append(mk("line",{x1:x(v),x2:x(v),y1:top0-4,y2:H-4,stroke:v===0?css("--ink-2"):css("--grid"),"stroke-width":v===0?1.5:1})); const tx=mk("text",{x:x(v),y:12,"text-anchor":"middle"}); tx.textContent=(v>0?"+":v<0?"−":"")+"$"+Math.abs(v); s.append(tx); }
+  sorted.forEach((r,i)=>{ const v=r.ltv-r.icac, y=top0+i*rowH+rowH/2, k=segIdx(r);
+    const lab=mk("text",{x:left-10,y:y+4,"text-anchor":"end","font-size":narrow?"11":"12.5"}); lab.textContent=SEG_LABEL[k]; lab.style.fill=css("--ink"); s.append(lab);
+    if(!narrow) s.append(mk("rect",{x:left-140,y:y-5,width:10,height:10,rx:2,fill:css(SEG_VAR[k])}));
+    const g=mk("g",{});
+    g.append(mk("rect",{x:Math.min(x(0),x(v)),y:y-9,width:Math.abs(x(v)-x(0)),height:18,rx:4,fill:css(v<0?"--bad":"--good"),"fill-opacity":.85}));
+    g.append(mk("line",{x1:x(r.ltv_p05-r.icac),x2:x(r.ltv_p95-r.icac),y1:y,y2:y,stroke:css("--ink"),"stroke-width":1.5}));
+    const vt=mk("text",{x:v<0?x(v)-6:x(v)+6,y:y+4,"text-anchor":v<0?"end":"start","font-weight":"600","font-size":"12"}); vt.textContent=smoney(v,0); vt.style.fill=css(v<0?"--bad":"--good"); g.append(vt);
+    g.append(mk("rect",{x:0,y:y-rowH/2,width:W,height:rowH,fill:"transparent"}));
+    hover(g,()=>[`${smoney(v,2)} net per extra customer`, SEG_LABEL[k], `Contribution LTV ${money(r.ltv,2)} − iCAC ${money(r.icac,2)}`, `90% range: ${smoney(r.ltv_p05-r.icac,0)} to ${smoney(r.ltv_p95-r.icac,0)}`, `${Math.round(r.incremental_buyers)} extra buyers in holdout · ${pct(r.forecast_share)} of LTV forecast`]);
+    s.append(g); });
+  b.append(el("div",{class:"scroll"}).appendChild(s).parentNode);
+  b.append(el("p",{class:"note",style:"margin:10px 0 0"}, `${SEG_LABEL[segIdx(top)]} ranks first by ${money((top.ltv-top.icac)-(sorted[1].ltv-sorted[1].icac),2)} over the next cell. ${robust?"Even its 5th-percentile LTV exceeds its iCAC.":"Its 5th-percentile LTV does not yet exceed iCAC."} The July 2025 cohort has ${M.asof==="2025-07"?"1 receipt":(Math.min(6,(+M.asof.slice(5))-6))+" receipts"} observed. The rest of the 12 is forecast.`));
+  const det=el("details",{class:"more"}); det.append(el("summary",{},"Show as table"));
+  const t=el("table",{class:"data"}); const h=el("tr"); ["Channel · need","Extra buyers","iCAC","Contribution LTV","90% range","LTV forecast share","LTV less iCAC"].forEach(x=>h.append(el("th",{},x))); t.append(h);
+  for (const r of sorted){ const v=r.ltv-r.icac; const tr=el("tr"); const c0=el("td"); c0.append(el("i",{class:"sw",style:`background:var(${SEG_VAR[segIdx(r)]});margin-right:6px;vertical-align:-1px`}), SEG_LABEL[segIdx(r)]);
+    tr.append(c0, el("td",{},String(Math.round(r.incremental_buyers))), el("td",{},money(r.icac,2)), el("td",{},money(r.ltv,2)), el("td",{},`${money(r.ltv_p05,0)}–${money(r.ltv_p95,0)}`), el("td",{},pct(r.forecast_share)), el("td",{class:v<0?"neg":"pos"},money(v,2))); t.append(tr); }
+  det.append(el("div",{class:"scroll"}).appendChild(t).parentNode); b.append(det);
+}
+
+function renderRepro(M){
+  const b=$("repro"); b.replaceChildren(); const R=DATA.repro;
+  if (!R.cohort_valuation_max_abs_diff){ b.append("Reproduction data unavailable."); return; }
+  const d=R.cohort_valuation_max_abs_diff;
+  b.append(el("p",{},`December 2025 replay vs. the run's saved model outputs (the PDF's source): maximum absolute difference in cohort contribution LTV ${d.ltv_before_cac_mean.toExponential(1)}, CAC ${d.cac.toExponential(1)}, net LTV ${d.net_ltv_mean.toExponential(1)}; payback months ${R.payback_month_equal?"identical":"differ"}; payback status ${R.payback_status_equal?"identical":"differs"}; segment LTV max difference ${R.segment_ltv_max_abs_diff.toExponential(1)}. Observed tables match the saved exports exactly.`));
+  const t=el("table",{class:"data",style:"max-width:520px"}); const h=el("tr"); ["Channel cell","PDF: LTV less iCAC","Replay (Dec 2025)"].forEach(x=>h.append(el("th",{},x))); t.append(h);
+  for (const r of R.channel_value_less_icac){ const tr=el("tr"); tr.append(el("td",{},r.cell), el("td",{},money(r.pdf,2)), el("td",{},money(r.replay,2))); t.append(tr); }
+  b.append(t);
+  const E=DATA.exec_pdf; b.append(el("p",{},`PDF executive metrics: ${E.map(e=>`${e.window_start.slice(0,7)}–${e.window_end.slice(0,7)}: CAC ${money(+e.blended_cac,2)}, 6-month contribution ${money(+e.cumulative_contribution_per_customer,2)}, cash after CAC ${money(+e.cash_after_cac_per_customer,2)}`).join("; ")}. Step to December 2025 to compare with section 3.`));
+}
+
+/* Controls */
+const go = i => { idx=Math.max(0,Math.min(DATA.months.length-1,i)); render(); };
+function stop(){ if(timer){clearInterval(timer);timer=null;} $("play").textContent="▶ Play"; }
+$("first").onclick=()=>{stop();go(0);}; $("last").onclick=()=>{stop();go(DATA.months.length-1);};
+$("prev").onclick=()=>{stop();go(idx-1);}; $("next").onclick=()=>{stop();go(idx+1);};
+$("play").onclick=()=>{ if(timer){stop();return;} if(idx===DATA.months.length-1) idx=0; $("play").textContent="❚❚ Pause"; render(); timer=setInterval(()=>{ if(idx>=DATA.months.length-1){stop();return;} go(idx+1); },1200); };
+document.addEventListener("keydown",e=>{ if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return; const K={ArrowLeft:"prev",ArrowRight:"next",Home:"first",End:"last"}; if(K[e.key]&&!e.metaKey&&!e.ctrlKey&&!e.altKey){ e.preventDefault(); $(K[e.key]).click(); } });
+$("theme").onclick=()=>{ const r=document.documentElement; const dark=r.dataset.theme? r.dataset.theme==="dark" : matchMedia("(prefers-color-scheme:dark)").matches; r.dataset.theme=dark?"light":"dark"; try{localStorage.setItem("sn-theme",r.dataset.theme);}catch(e){} render(); };
+try { const t=localStorage.getItem("sn-theme"); if(t) document.documentElement.dataset.theme=t; } catch(e){}
+let rz; addEventListener("resize",()=>{ clearTimeout(rz); rz=setTimeout(()=>{ renderLtv(DATA.months[idx]); renderDecision(DATA.months[idx]); },120); });
+buildTicks();
+try { const h=location.hash.slice(1); const i=DATA.months.findIndex(m=>m.asof===h); idx = i>=0 ? i : DATA.months.length-1; } catch(e){ idx=DATA.months.length-1; }
+render();
+</script>
+</body>
+</html>
